@@ -1,0 +1,21 @@
+[0.018s] Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_05_networking': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_05_networking -DCMAKE_INSTALL_PREFIX=/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking
+[0.183s] -- The C compiler identification is GNU 13.3.0
+[0.319s] -- The CXX compiler identification is GNU 13.3.0
+[0.342s] -- Detecting C compiler ABI info
+[0.441s] -- Detecting C compiler ABI info - done
+[0.464s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.465s] -- Detecting C compile features
+[0.466s] -- Detecting C compile features - done
+[0.480s] -- Detecting CXX compiler ABI info
+[0.587s] -- Detecting CXX compiler ABI info - done
+[0.600s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.600s] -- Detecting CXX compile features
+[0.601s] -- Detecting CXX compile features - done
+[0.605s] -- Found ament_cmake: 2.5.3 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.769s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.906s] -- Found ament_lint_auto: 0.17.1 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.029s] -- Added test 'lint_cmake' to check CMake code style
+[1.030s] -- Added test 'xmllint' to check XML markup files
+[1.033s] -- Configuring done (1.0s)
+[1.036s] -- Generating done (0.0s)
+[1.038s] -- Build files have been written to: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_05_networking

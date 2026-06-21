@@ -1,0 +1,286 @@
+[0.000000] (-) TimerEvent: {}
+[0.000245] (-) JobUnselected: {'identifier': 'pkg_01_basic_nodes'}
+[0.000275] (-) JobUnselected: {'identifier': 'pkg_02_pubs_and_subs'}
+[0.000305] (-) JobUnselected: {'identifier': 'pkg_04_msgs'}
+[0.000328] (-) JobUnselected: {'identifier': 'pkg_05_networking'}
+[0.000352] (pkg_03_services) JobQueued: {'identifier': 'pkg_03_services', 'dependencies': OrderedDict()}
+[0.000377] (pkg_03_services) JobStarted: {'identifier': 'pkg_03_services'}
+[0.009158] (pkg_03_services) JobProgress: {'identifier': 'pkg_03_services', 'progress': 'cmake'}
+[0.010184] (pkg_03_services) JobProgress: {'identifier': 'pkg_03_services', 'progress': 'build'}
+[0.010608] (pkg_03_services) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_03_services', '--', '-j12', '-l12'], 'cwd': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_03_services', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'angmolgo', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/angmolgo', 'OLDPWD': '/home/angmolgo', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2002', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'angmolgo', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'angmolgo', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/Acer-AngMol-Ubu:@/tmp/.ICE-unix/1970,unix/Acer-AngMol-Ubu:/tmp/.ICE-unix/1970', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/21b49c0e_591c_4796_8b6a_f81980ac0ef2', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.95', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs:/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_01_basic_nodes:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_03_services', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs:/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_01_basic_nodes:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.034526] (pkg_03_services) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.3 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.099623] (-) TimerEvent: {}
+[0.199860] (-) TimerEvent: {}
+[0.222069] (pkg_03_services) StdoutLine: {'line': b'-- Found rclpy: 7.1.3 (/opt/ros/jazzy/share/rclpy/cmake)\n'}
+[0.224220] (pkg_03_services) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[0.230352] (pkg_03_services) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.276228] (pkg_03_services) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.299962] (-) TimerEvent: {}
+[0.319109] (pkg_03_services) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.5 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[0.400080] (-) TimerEvent: {}
+[0.500410] (-) TimerEvent: {}
+[0.600650] (-) TimerEvent: {}
+[0.700868] (-) TimerEvent: {}
+[0.801084] (-) TimerEvent: {}
+[0.880878] (pkg_03_services) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[0.901163] (-) TimerEvent: {}
+[1.001363] (-) TimerEvent: {}
+[1.101579] (-) TimerEvent: {}
+[1.201761] (-) TimerEvent: {}
+[1.248454] (pkg_03_services) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.301877] (-) TimerEvent: {}
+[1.402105] (-) TimerEvent: {}
+[1.502361] (-) TimerEvent: {}
+[1.602572] (-) TimerEvent: {}
+[1.702756] (-) TimerEvent: {}
+[1.739632] (pkg_03_services) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.744170] (pkg_03_services) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[1.802838] (-) TimerEvent: {}
+[1.867870] (pkg_03_services) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3  \n'}
+[1.902950] (-) TimerEvent: {}
+[2.003207] (-) TimerEvent: {}
+[2.103414] (-) TimerEvent: {}
+[2.203592] (-) TimerEvent: {}
+[2.241146] (pkg_03_services) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[2.271212] (pkg_03_services) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.1 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[2.283377] (pkg_03_services) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[2.283521] (pkg_03_services) StdoutLine: {'line': b"-- Configured 'flake8' exclude dirs and/or files: \n"}
+[2.284062] (pkg_03_services) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.284427] (pkg_03_services) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[2.285603] (pkg_03_services) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.288245] (pkg_03_services) StdoutLine: {'line': b'-- Configuring done (2.3s)\n'}
+[2.303697] (-) TimerEvent: {}
+[2.324432] (pkg_03_services) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[2.335979] (pkg_03_services) StdoutLine: {'line': b'-- Build files have been written to: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_03_services\n'}
+[2.366072] (pkg_03_services) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[2.373614] (pkg_03_services) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_copy_pkg_03_services\n'}
+[2.403814] (-) TimerEvent: {}
+[2.504053] (-) TimerEvent: {}
+[2.554249] (pkg_03_services) StdoutLine: {'line': b'[  2%] Built target pkg_03_services__rosidl_generator_type_description\n'}
+[2.564133] (pkg_03_services) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[2.574234] (pkg_03_services) StdoutLine: {'line': b'[  8%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[2.601793] (pkg_03_services) StdoutLine: {'line': b'running egg_info\n'}
+[2.602648] (pkg_03_services) StdoutLine: {'line': b'creating pkg_03_services.egg-info\n'}
+[2.604143] (-) TimerEvent: {}
+[2.626512] (pkg_03_services) StdoutLine: {'line': b'writing pkg_03_services.egg-info/PKG-INFO\n'}
+[2.626743] (pkg_03_services) StdoutLine: {'line': b'writing dependency_links to pkg_03_services.egg-info/dependency_links.txt\n'}
+[2.626947] (pkg_03_services) StdoutLine: {'line': b'writing top-level names to pkg_03_services.egg-info/top_level.txt\n'}
+[2.627047] (pkg_03_services) StdoutLine: {'line': b"writing manifest file 'pkg_03_services.egg-info/SOURCES.txt'\n"}
+[2.690165] (pkg_03_services) StdoutLine: {'line': b"reading manifest file 'pkg_03_services.egg-info/SOURCES.txt'\n"}
+[2.690808] (pkg_03_services) StdoutLine: {'line': b"writing manifest file 'pkg_03_services.egg-info/SOURCES.txt'\n"}
+[2.704233] (-) TimerEvent: {}
+[2.714548] (pkg_03_services) StdoutLine: {'line': b'[  8%] Built target ament_cmake_python_build_pkg_03_services_egg\n'}
+[2.804316] (-) TimerEvent: {}
+[2.851437] (pkg_03_services) StdoutLine: {'line': b'[  8%] Built target pkg_03_services__cpp\n'}
+[2.870121] (pkg_03_services) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/pkg_03_services__rosidl_generator_c.dir/rosidl_generator_c/pkg_03_services/srv/detail/power_int__description.c.o\x1b[0m\n'}
+[2.870278] (pkg_03_services) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/pkg_03_services__rosidl_generator_c.dir/rosidl_generator_c/pkg_03_services/srv/detail/power_int__functions.c.o\x1b[0m\n'}
+[2.870360] (pkg_03_services) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/pkg_03_services__rosidl_generator_c.dir/rosidl_generator_c/pkg_03_services/srv/detail/power_int__type_support.c.o\x1b[0m\n'}
+[2.904439] (-) TimerEvent: {}
+[2.968823] (pkg_03_services) StdoutLine: {'line': b'[ 20%] \x1b[32m\x1b[1mLinking C shared library libpkg_03_services__rosidl_generator_c.so\x1b[0m\n'}
+[3.001089] (pkg_03_services) StdoutLine: {'line': b'[ 20%] Built target pkg_03_services__rosidl_generator_c\n'}
+[3.004532] (-) TimerEvent: {}
+[3.013085] (pkg_03_services) StdoutLine: {'line': b'[ 26%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[3.013458] (pkg_03_services) StdoutLine: {'line': b'[ 26%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[3.013792] (pkg_03_services) StdoutLine: {'line': b'[ 29%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[3.014105] (pkg_03_services) StdoutLine: {'line': b'[ 32%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[3.014447] (pkg_03_services) StdoutLine: {'line': b'[ 35%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[3.014685] (pkg_03_services) StdoutLine: {'line': b'[ 38%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[3.104633] (-) TimerEvent: {}
+[3.204914] (-) TimerEvent: {}
+[3.305167] (-) TimerEvent: {}
+[3.306142] (pkg_03_services) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/pkg_03_services__rosidl_typesupport_c.dir/rosidl_typesupport_c/pkg_03_services/srv/power_int__type_support.cpp.o\x1b[0m\n'}
+[3.323641] (pkg_03_services) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object CMakeFiles/pkg_03_services__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/pkg_03_services/srv/power_int__type_support.cpp.o\x1b[0m\n'}
+[3.360632] (pkg_03_services) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/pkg_03_services__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/pkg_03_services/srv/detail/power_int__type_support.cpp.o\x1b[0m\n'}
+[3.372359] (pkg_03_services) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding C object CMakeFiles/pkg_03_services__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/pkg_03_services/srv/detail/power_int__type_support.c.o\x1b[0m\n'}
+[3.394578] (pkg_03_services) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/pkg_03_services__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/pkg_03_services/srv/detail/dds_fastrtps/power_int__type_support.cpp.o\x1b[0m\n'}
+[3.401001] (pkg_03_services) StdoutLine: {'line': b'[ 55%] \x1b[32m\x1b[1mLinking CXX shared library libpkg_03_services__rosidl_typesupport_c.so\x1b[0m\n'}
+[3.405261] (-) TimerEvent: {}
+[3.419171] (pkg_03_services) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding CXX object CMakeFiles/pkg_03_services__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/pkg_03_services/srv/detail/power_int__type_support_c.cpp.o\x1b[0m\n'}
+[3.434381] (pkg_03_services) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking C shared library libpkg_03_services__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[3.455015] (pkg_03_services) StdoutLine: {'line': b'[ 61%] Built target pkg_03_services__rosidl_typesupport_c\n'}
+[3.473187] (pkg_03_services) StdoutLine: {'line': b'[ 61%] Built target pkg_03_services__rosidl_typesupport_introspection_c\n'}
+[3.505386] (-) TimerEvent: {}
+[3.605713] (-) TimerEvent: {}
+[3.705989] (-) TimerEvent: {}
+[3.806267] (-) TimerEvent: {}
+[3.837075] (pkg_03_services) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking CXX shared library libpkg_03_services__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[3.856231] (pkg_03_services) StdoutLine: {'line': b'[ 67%] \x1b[32m\x1b[1mLinking CXX shared library libpkg_03_services__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[3.906386] (-) TimerEvent: {}
+[3.928394] (pkg_03_services) StdoutLine: {'line': b'[ 67%] Built target pkg_03_services__rosidl_typesupport_cpp\n'}
+[3.947874] (pkg_03_services) StdoutLine: {'line': b'[ 67%] Built target pkg_03_services__rosidl_typesupport_introspection_cpp\n'}
+[3.984921] (pkg_03_services) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX shared library libpkg_03_services__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[4.006507] (-) TimerEvent: {}
+[4.034608] (pkg_03_services) StdoutLine: {'line': b'[ 70%] Built target pkg_03_services__rosidl_typesupport_fastrtps_c\n'}
+[4.106604] (-) TimerEvent: {}
+[4.122089] (pkg_03_services) StdoutLine: {'line': b'[ 73%] \x1b[32m\x1b[1mLinking CXX shared library libpkg_03_services__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[4.187010] (pkg_03_services) StdoutLine: {'line': b'[ 73%] Built target pkg_03_services__rosidl_typesupport_fastrtps_cpp\n'}
+[4.203233] (pkg_03_services) StdoutLine: {'line': b'[ 73%] Built target pkg_03_services\n'}
+[4.206707] (-) TimerEvent: {}
+[4.221533] (pkg_03_services) StdoutLine: {'line': b'[ 76%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[4.306824] (-) TimerEvent: {}
+[4.407038] (-) TimerEvent: {}
+[4.507264] (-) TimerEvent: {}
+[4.552608] (pkg_03_services) StdoutLine: {'line': b'[ 76%] Built target pkg_03_services__py\n'}
+[4.570824] (pkg_03_services) StdoutLine: {'line': b'[ 79%] \x1b[32mBuilding C object CMakeFiles/pkg_03_services__rosidl_generator_py.dir/rosidl_generator_py/pkg_03_services/srv/_power_int_s.c.o\x1b[0m\n'}
+[4.607383] (-) TimerEvent: {}
+[4.707582] (-) TimerEvent: {}
+[4.744083] (pkg_03_services) StdoutLine: {'line': b'[ 82%] \x1b[32m\x1b[1mLinking C shared library libpkg_03_services__rosidl_generator_py.so\x1b[0m\n'}
+[4.781534] (pkg_03_services) StdoutLine: {'line': b'[ 82%] Built target pkg_03_services__rosidl_generator_py\n'}
+[4.801983] (pkg_03_services) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/pkg_03_services_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/pkg_03_services/_pkg_03_services_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[4.802229] (pkg_03_services) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/pkg_03_services_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/pkg_03_services/_pkg_03_services_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[4.802401] (pkg_03_services) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/pkg_03_services_s__rosidl_typesupport_c.dir/rosidl_generator_py/pkg_03_services/_pkg_03_services_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[4.807701] (-) TimerEvent: {}
+[4.907976] (-) TimerEvent: {}
+[4.922858] (pkg_03_services) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/pkg_03_services/pkg_03_services_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[4.923021] (pkg_03_services) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/pkg_03_services/pkg_03_services_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[4.926611] (pkg_03_services) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/pkg_03_services/pkg_03_services_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[4.955443] (pkg_03_services) StdoutLine: {'line': b'[100%] Built target pkg_03_services_s__rosidl_typesupport_introspection_c\n'}
+[4.955618] (pkg_03_services) StdoutLine: {'line': b'[100%] Built target pkg_03_services_s__rosidl_typesupport_c\n'}
+[4.960497] (pkg_03_services) StdoutLine: {'line': b'[100%] Built target pkg_03_services_s__rosidl_typesupport_fastrtps_c\n'}
+[4.971751] (pkg_03_services) CommandEnded: {'returncode': 0}
+[4.972220] (pkg_03_services) JobProgress: {'identifier': 'pkg_03_services', 'progress': 'install'}
+[4.980023] (pkg_03_services) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_03_services'], 'cwd': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_03_services', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'angmolgo', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/angmolgo', 'OLDPWD': '/home/angmolgo', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2002', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'angmolgo', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'angmolgo', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/Acer-AngMol-Ubu:@/tmp/.ICE-unix/1970,unix/Acer-AngMol-Ubu:/tmp/.ICE-unix/1970', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/21b49c0e_591c_4796_8b6a_f81980ac0ef2', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.95', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs:/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_01_basic_nodes:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_03_services', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs:/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_01_basic_nodes:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[4.987348] (pkg_03_services) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[4.987562] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/pkg_03_services/server_node_pow\n'}
+[4.987728] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/ament_index/resource_index/rosidl_interfaces/pkg_03_services\n'}
+[4.987897] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/srv/PowerInt.json\n'}
+[4.988029] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services\n'}
+[4.988250] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/msg\n'}
+[4.988370] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/msg/rosidl_generator_c__visibility_control.h\n'}
+[4.988507] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv\n'}
+[4.988660] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv/power_int.h\n'}
+[4.988794] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv/detail\n'}
+[4.988921] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv/detail/power_int__type_support.h\n'}
+[4.989045] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv/detail/power_int__struct.h\n'}
+[4.989213] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv/detail/power_int__type_support.c\n'}
+[4.989320] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv/detail/power_int__functions.h\n'}
+[4.989503] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv/detail/power_int__functions.c\n'}
+[4.989676] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv/detail/power_int__description.c\n'}
+[4.989848] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/environment/library_path.sh\n'}
+[4.989994] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/environment/library_path.dsv\n'}
+[4.990147] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/libpkg_03_services__rosidl_generator_c.so\n'}
+[4.990350] (pkg_03_services) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/libpkg_03_services__rosidl_generator_c.so" to ""\n'}
+[4.990524] (pkg_03_services) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services\n'}
+[4.990657] (pkg_03_services) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/msg\n'}
+[4.990790] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[4.990902] (pkg_03_services) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv\n'}
+[4.991005] (pkg_03_services) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv/detail\n'}
+[4.991153] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv/detail/power_int__rosidl_typesupport_fastrtps_c.h\n'}
+[4.991271] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/libpkg_03_services__rosidl_typesupport_fastrtps_c.so\n'}
+[4.991415] (pkg_03_services) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/libpkg_03_services__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[4.991537] (pkg_03_services) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services\n'}
+[4.991643] (pkg_03_services) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/msg\n'}
+[4.991768] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[4.991875] (pkg_03_services) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv\n'}
+[4.991982] (pkg_03_services) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv/detail\n'}
+[4.992119] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv/detail/power_int__type_support.c\n'}
+[4.992232] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv/detail/power_int__rosidl_typesupport_introspection_c.h\n'}
+[4.992372] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/libpkg_03_services__rosidl_typesupport_introspection_c.so\n'}
+[4.992580] (pkg_03_services) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/libpkg_03_services__rosidl_typesupport_introspection_c.so" to ""\n'}
+[4.992750] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/libpkg_03_services__rosidl_typesupport_c.so\n'}
+[4.992945] (pkg_03_services) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/libpkg_03_services__rosidl_typesupport_c.so" to ""\n'}
+[4.993121] (pkg_03_services) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services\n'}
+[4.993302] (pkg_03_services) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/msg\n'}
+[4.993455] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[4.993595] (pkg_03_services) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv\n'}
+[4.993734] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv/power_int.hpp\n'}
+[4.993857] (pkg_03_services) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv/detail\n'}
+[4.993981] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv/detail/power_int__type_support.hpp\n'}
+[4.994086] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv/detail/power_int__traits.hpp\n'}
+[4.994204] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv/detail/power_int__builder.hpp\n'}
+[4.994317] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv/detail/power_int__struct.hpp\n'}
+[4.994464] (pkg_03_services) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services\n'}
+[4.994612] (pkg_03_services) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/msg\n'}
+[4.994742] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[4.994876] (pkg_03_services) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv\n'}
+[4.994986] (pkg_03_services) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv/detail\n'}
+[4.995093] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv/detail/dds_fastrtps\n'}
+[4.995231] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv/detail/power_int__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[4.995385] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/libpkg_03_services__rosidl_typesupport_fastrtps_cpp.so\n'}
+[4.995509] (pkg_03_services) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/libpkg_03_services__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[4.995629] (pkg_03_services) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services\n'}
+[4.995753] (pkg_03_services) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv\n'}
+[4.995900] (pkg_03_services) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv/detail\n'}
+[4.996038] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv/detail/power_int__type_support.cpp\n'}
+[4.996247] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/include/pkg_03_services/pkg_03_services/srv/detail/power_int__rosidl_typesupport_introspection_cpp.hpp\n'}
+[4.996401] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/libpkg_03_services__rosidl_typesupport_introspection_cpp.so\n'}
+[4.996522] (pkg_03_services) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/libpkg_03_services__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[4.996633] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/libpkg_03_services__rosidl_typesupport_cpp.so\n'}
+[4.996771] (pkg_03_services) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/libpkg_03_services__rosidl_typesupport_cpp.so" to ""\n'}
+[4.996895] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/environment/pythonpath.sh\n'}
+[4.997018] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/environment/pythonpath.dsv\n'}
+[4.997147] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services-0.0.0-py3.12.egg-info\n'}
+[4.997260] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[4.997431] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[4.997562] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[4.997737] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[4.997905] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services\n'}
+[4.998052] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services/_pkg_03_services_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[4.998195] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services/__init__.py\n'}
+[4.998327] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services/pkg_03_services_s__rosidl_typesupport_fastrtps_c.so\n'}
+[4.998455] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services/pkg_03_services_s__rosidl_typesupport_c.so\n'}
+[4.998560] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services/_pkg_03_services_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[4.998671] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services/pkg_03_services_s__rosidl_typesupport_introspection_c.so\n'}
+[4.998775] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services/_pkg_03_services_s.ep.rosidl_typesupport_c.c\n'}
+[4.998878] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services/srv\n'}
+[4.998982] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services/srv/__init__.py\n'}
+[4.999087] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services/srv/_power_int.py\n'}
+[4.999235] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services/srv/_power_int_s.c\n'}
+[5.008054] (-) TimerEvent: {}
+[5.036960] (pkg_03_services) StdoutLine: {'line': b"Listing '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services'...\n"}
+[5.037159] (pkg_03_services) StdoutLine: {'line': b"Compiling '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services/__init__.py'...\n"}
+[5.037302] (pkg_03_services) StdoutLine: {'line': b"Listing '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services/srv'...\n"}
+[5.037417] (pkg_03_services) StdoutLine: {'line': b"Compiling '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services/srv/__init__.py'...\n"}
+[5.037529] (pkg_03_services) StdoutLine: {'line': b"Compiling '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services/srv/_power_int.py'...\n"}
+[5.041837] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services/pkg_03_services_s__rosidl_typesupport_fastrtps_c.so\n'}
+[5.042163] (pkg_03_services) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services/pkg_03_services_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[5.042384] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services/pkg_03_services_s__rosidl_typesupport_introspection_c.so\n'}
+[5.042719] (pkg_03_services) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services/pkg_03_services_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[5.042926] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services/pkg_03_services_s__rosidl_typesupport_c.so\n'}
+[5.043246] (pkg_03_services) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages/pkg_03_services/pkg_03_services_s__rosidl_typesupport_c.so" to ""\n'}
+[5.043411] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/libpkg_03_services__rosidl_generator_py.so\n'}
+[5.043701] (pkg_03_services) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/libpkg_03_services__rosidl_generator_py.so" to ""\n'}
+[5.043860] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/srv/PowerInt.idl\n'}
+[5.043975] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/srv/PowerInt.srv\n'}
+[5.044111] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/ament_index/resource_index/package_run_dependencies/pkg_03_services\n'}
+[5.044251] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/ament_index/resource_index/parent_prefix_path/pkg_03_services\n'}
+[5.044417] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/environment/ament_prefix_path.sh\n'}
+[5.044534] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/environment/ament_prefix_path.dsv\n'}
+[5.044662] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/environment/path.sh\n'}
+[5.044805] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/environment/path.dsv\n'}
+[5.044940] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/local_setup.bash\n'}
+[5.045088] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/local_setup.sh\n'}
+[5.045230] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/local_setup.zsh\n'}
+[5.045382] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/local_setup.dsv\n'}
+[5.045507] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/package.dsv\n'}
+[5.045652] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/ament_index/resource_index/packages/pkg_03_services\n'}
+[5.045814] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/export_pkg_03_services__rosidl_generator_cExport.cmake\n'}
+[5.045988] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/export_pkg_03_services__rosidl_generator_cExport-noconfig.cmake\n'}
+[5.046150] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/export_pkg_03_services__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[5.046309] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/export_pkg_03_services__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[5.046452] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/pkg_03_services__rosidl_typesupport_introspection_cExport.cmake\n'}
+[5.046583] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/pkg_03_services__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[5.046718] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/pkg_03_services__rosidl_typesupport_cExport.cmake\n'}
+[5.046845] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/pkg_03_services__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[5.046970] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/export_pkg_03_services__rosidl_generator_cppExport.cmake\n'}
+[5.047111] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/export_pkg_03_services__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[5.047246] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/export_pkg_03_services__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[5.047377] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/pkg_03_services__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[5.047514] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/pkg_03_services__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[5.047653] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/pkg_03_services__rosidl_typesupport_cppExport.cmake\n'}
+[5.047780] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/pkg_03_services__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[5.047906] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/export_pkg_03_services__rosidl_generator_pyExport.cmake\n'}
+[5.048030] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/export_pkg_03_services__rosidl_generator_pyExport-noconfig.cmake\n'}
+[5.048159] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/rosidl_cmake-extras.cmake\n'}
+[5.048300] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[5.048468] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[5.048625] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[5.048774] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[5.048922] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[5.049062] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[5.049251] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/pkg_03_servicesConfig.cmake\n'}
+[5.049448] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/cmake/pkg_03_servicesConfig-version.cmake\n'}
+[5.049573] (pkg_03_services) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/package.xml\n'}
+[5.051551] (pkg_03_services) CommandEnded: {'returncode': 0}
+[5.071928] (pkg_03_services) JobEnded: {'identifier': 'pkg_03_services', 'rc': 0}
+[5.072541] (-) EventReactorShutdown: {}

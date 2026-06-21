@@ -1,0 +1,9 @@
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/CMakeFiles/uninstall.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/CMakeFiles/pkg_02_pubs_and_subs_uninstall.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/CMakeFiles/test.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/CMakeFiles/edit_cache.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/CMakeFiles/rebuild_cache.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/CMakeFiles/list_install_components.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/CMakeFiles/install.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/CMakeFiles/install/local.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/CMakeFiles/install/strip.dir

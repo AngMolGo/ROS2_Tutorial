@@ -1,0 +1,4 @@
+uint64 base
+uint64 exponent
+---
+uint64 result

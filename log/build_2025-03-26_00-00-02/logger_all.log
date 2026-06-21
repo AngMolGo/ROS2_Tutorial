@@ -1,0 +1,358 @@
+[0.100s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.100s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x760e60f4f710>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x760e61077aa0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x760e61077aa0>>, mixin_verb=('build',))
+[0.139s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.139s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.139s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.139s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.139s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.139s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.139s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_01_basic_nodes) by extensions ['ignore', 'ignore_ament_install']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_01_basic_nodes) by extension 'ignore'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_01_basic_nodes) by extension 'ignore_ament_install'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_01_basic_nodes) by extensions ['colcon_pkg']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_01_basic_nodes) by extension 'colcon_pkg'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_01_basic_nodes) by extensions ['colcon_meta']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_01_basic_nodes) by extension 'colcon_meta'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_01_basic_nodes) by extensions ['ros']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_01_basic_nodes) by extension 'ros'
+[0.171s] DEBUG:colcon.colcon_core.package_identification:Package 'src/pkg_01_basic_nodes' with type 'ros.ament_cmake' and name 'pkg_01_basic_nodes'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_02_pubs_and_subs) by extensions ['ignore', 'ignore_ament_install']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_02_pubs_and_subs) by extension 'ignore'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_02_pubs_and_subs) by extension 'ignore_ament_install'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_02_pubs_and_subs) by extensions ['colcon_pkg']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_02_pubs_and_subs) by extension 'colcon_pkg'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_02_pubs_and_subs) by extensions ['colcon_meta']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_02_pubs_and_subs) by extension 'colcon_meta'
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_02_pubs_and_subs) by extensions ['ros']
+[0.172s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_02_pubs_and_subs) by extension 'ros'
+[0.173s] DEBUG:colcon.colcon_core.package_identification:Package 'src/pkg_02_pubs_and_subs' with type 'ros.ament_cmake' and name 'pkg_02_pubs_and_subs'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_03_services) by extensions ['ignore', 'ignore_ament_install']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_03_services) by extension 'ignore'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_03_services) by extension 'ignore_ament_install'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_03_services) by extensions ['colcon_pkg']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_03_services) by extension 'colcon_pkg'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_03_services) by extensions ['colcon_meta']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_03_services) by extension 'colcon_meta'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_03_services) by extensions ['ros']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_03_services) by extension 'ros'
+[0.174s] DEBUG:colcon.colcon_core.package_identification:Package 'src/pkg_03_services' with type 'ros.ament_cmake' and name 'pkg_03_services'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_04_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_04_msgs) by extension 'ignore'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_04_msgs) by extension 'ignore_ament_install'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_04_msgs) by extensions ['colcon_pkg']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_04_msgs) by extension 'colcon_pkg'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_04_msgs) by extensions ['colcon_meta']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_04_msgs) by extension 'colcon_meta'
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_04_msgs) by extensions ['ros']
+[0.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_04_msgs) by extension 'ros'
+[0.176s] DEBUG:colcon.colcon_core.package_identification:Package 'src/pkg_04_msgs' with type 'ros.ament_cmake' and name 'pkg_04_msgs'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_05_networking) by extensions ['ignore', 'ignore_ament_install']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_05_networking) by extension 'ignore'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_05_networking) by extension 'ignore_ament_install'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_05_networking) by extensions ['colcon_pkg']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_05_networking) by extension 'colcon_pkg'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_05_networking) by extensions ['colcon_meta']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_05_networking) by extension 'colcon_meta'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_05_networking) by extensions ['ros']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/pkg_05_networking) by extension 'ros'
+[0.177s] DEBUG:colcon.colcon_core.package_identification:Package 'src/pkg_05_networking' with type 'ros.ament_cmake' and name 'pkg_05_networking'
+[0.177s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.177s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.177s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.177s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.177s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.196s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.197s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.197s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.198s] Level 5:colcon.colcon_core.verb:set package 'pkg_01_basic_nodes' build argument 'cmake_args' from command line to 'None'
+[0.198s] Level 5:colcon.colcon_core.verb:set package 'pkg_01_basic_nodes' build argument 'cmake_target' from command line to 'None'
+[0.198s] Level 5:colcon.colcon_core.verb:set package 'pkg_01_basic_nodes' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.198s] Level 5:colcon.colcon_core.verb:set package 'pkg_01_basic_nodes' build argument 'cmake_clean_cache' from command line to 'False'
+[0.198s] Level 5:colcon.colcon_core.verb:set package 'pkg_01_basic_nodes' build argument 'cmake_clean_first' from command line to 'False'
+[0.198s] Level 5:colcon.colcon_core.verb:set package 'pkg_01_basic_nodes' build argument 'cmake_force_configure' from command line to 'False'
+[0.198s] Level 5:colcon.colcon_core.verb:set package 'pkg_01_basic_nodes' build argument 'ament_cmake_args' from command line to 'None'
+[0.198s] Level 5:colcon.colcon_core.verb:set package 'pkg_01_basic_nodes' build argument 'catkin_cmake_args' from command line to 'None'
+[0.199s] Level 5:colcon.colcon_core.verb:set package 'pkg_01_basic_nodes' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.199s] DEBUG:colcon.colcon_core.verb:Building package 'pkg_01_basic_nodes' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_01_basic_nodes', 'merge_install': False, 'path': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_01_basic_nodes', 'symlink_install': False, 'test_result_base': None}
+[0.199s] Level 5:colcon.colcon_core.verb:set package 'pkg_02_pubs_and_subs' build argument 'cmake_args' from command line to 'None'
+[0.199s] Level 5:colcon.colcon_core.verb:set package 'pkg_02_pubs_and_subs' build argument 'cmake_target' from command line to 'None'
+[0.199s] Level 5:colcon.colcon_core.verb:set package 'pkg_02_pubs_and_subs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.199s] Level 5:colcon.colcon_core.verb:set package 'pkg_02_pubs_and_subs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.199s] Level 5:colcon.colcon_core.verb:set package 'pkg_02_pubs_and_subs' build argument 'cmake_clean_first' from command line to 'False'
+[0.199s] Level 5:colcon.colcon_core.verb:set package 'pkg_02_pubs_and_subs' build argument 'cmake_force_configure' from command line to 'False'
+[0.199s] Level 5:colcon.colcon_core.verb:set package 'pkg_02_pubs_and_subs' build argument 'ament_cmake_args' from command line to 'None'
+[0.199s] Level 5:colcon.colcon_core.verb:set package 'pkg_02_pubs_and_subs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.199s] Level 5:colcon.colcon_core.verb:set package 'pkg_02_pubs_and_subs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.199s] DEBUG:colcon.colcon_core.verb:Building package 'pkg_02_pubs_and_subs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_02_pubs_and_subs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs', 'merge_install': False, 'path': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_02_pubs_and_subs', 'symlink_install': False, 'test_result_base': None}
+[0.199s] Level 5:colcon.colcon_core.verb:set package 'pkg_03_services' build argument 'cmake_args' from command line to 'None'
+[0.199s] Level 5:colcon.colcon_core.verb:set package 'pkg_03_services' build argument 'cmake_target' from command line to 'None'
+[0.199s] Level 5:colcon.colcon_core.verb:set package 'pkg_03_services' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.199s] Level 5:colcon.colcon_core.verb:set package 'pkg_03_services' build argument 'cmake_clean_cache' from command line to 'False'
+[0.199s] Level 5:colcon.colcon_core.verb:set package 'pkg_03_services' build argument 'cmake_clean_first' from command line to 'False'
+[0.199s] Level 5:colcon.colcon_core.verb:set package 'pkg_03_services' build argument 'cmake_force_configure' from command line to 'False'
+[0.199s] Level 5:colcon.colcon_core.verb:set package 'pkg_03_services' build argument 'ament_cmake_args' from command line to 'None'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'pkg_03_services' build argument 'catkin_cmake_args' from command line to 'None'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'pkg_03_services' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.200s] DEBUG:colcon.colcon_core.verb:Building package 'pkg_03_services' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_03_services', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services', 'merge_install': False, 'path': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_03_services', 'symlink_install': False, 'test_result_base': None}
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'pkg_04_msgs' build argument 'cmake_args' from command line to 'None'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'pkg_04_msgs' build argument 'cmake_target' from command line to 'None'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'pkg_04_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'pkg_04_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'pkg_04_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'pkg_04_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'pkg_04_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'pkg_04_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'pkg_04_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.200s] DEBUG:colcon.colcon_core.verb:Building package 'pkg_04_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_04_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs', 'merge_install': False, 'path': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_04_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'pkg_05_networking' build argument 'cmake_args' from command line to 'None'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'pkg_05_networking' build argument 'cmake_target' from command line to 'None'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'pkg_05_networking' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'pkg_05_networking' build argument 'cmake_clean_cache' from command line to 'False'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'pkg_05_networking' build argument 'cmake_clean_first' from command line to 'False'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'pkg_05_networking' build argument 'cmake_force_configure' from command line to 'False'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'pkg_05_networking' build argument 'ament_cmake_args' from command line to 'None'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'pkg_05_networking' build argument 'catkin_cmake_args' from command line to 'None'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'pkg_05_networking' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.201s] DEBUG:colcon.colcon_core.verb:Building package 'pkg_05_networking' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_05_networking', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking', 'merge_install': False, 'path': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_05_networking', 'symlink_install': False, 'test_result_base': None}
+[0.201s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.202s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.202s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_01_basic_nodes' with build type 'ament_cmake'
+[0.202s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_01_basic_nodes'
+[0.205s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.205s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.205s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.207s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_02_pubs_and_subs' with build type 'ament_cmake'
+[0.207s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_02_pubs_and_subs'
+[0.208s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.208s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.210s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_03_services' with build type 'ament_cmake'
+[0.210s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_03_services'
+[0.210s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.210s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.211s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_04_msgs' with build type 'ament_cmake'
+[0.211s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_04_msgs'
+[0.211s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.212s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.213s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_05_networking' with build type 'ament_cmake'
+[0.213s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_05_networking'
+[0.213s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.213s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.219s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes -- -j12 -l12
+[0.222s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_02_pubs_and_subs': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_02_pubs_and_subs -- -j12 -l12
+[0.225s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_03_services': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_03_services -- -j12 -l12
+[0.231s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_04_msgs': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_04_msgs -- -j12 -l12
+[0.237s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_05_networking': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_05_networking -- -j12 -l12
+[0.269s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_02_pubs_and_subs' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_02_pubs_and_subs -- -j12 -l12
+[0.285s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_02_pubs_and_subs': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_02_pubs_and_subs
+[0.286s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_05_networking' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_05_networking -- -j12 -l12
+[0.288s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_05_networking': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_05_networking
+[0.305s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pkg_02_pubs_and_subs)
+[0.306s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_02_pubs_and_subs' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_02_pubs_and_subs
+[0.314s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs' for CMake module files
+[0.315s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs' for CMake config files
+[0.316s] Level 1:colcon.colcon_core.shell:create_environment_hook('pkg_02_pubs_and_subs', 'cmake_prefix_path')
+[0.316s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/hook/cmake_prefix_path.ps1'
+[0.318s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/hook/cmake_prefix_path.dsv'
+[0.319s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/hook/cmake_prefix_path.sh'
+[0.320s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/lib'
+[0.321s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/bin'
+[0.321s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/lib/pkgconfig/pkg_02_pubs_and_subs.pc'
+[0.325s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/lib/python3.12/site-packages'
+[0.325s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/bin'
+[0.326s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/package.ps1'
+[0.328s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/package.dsv'
+[0.329s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/package.sh'
+[0.330s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/package.bash'
+[0.332s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/package.zsh'
+[0.333s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/colcon-core/packages/pkg_02_pubs_and_subs)
+[0.334s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pkg_02_pubs_and_subs)
+[0.334s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs' for CMake module files
+[0.335s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs' for CMake config files
+[0.336s] Level 1:colcon.colcon_core.shell:create_environment_hook('pkg_02_pubs_and_subs', 'cmake_prefix_path')
+[0.337s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/hook/cmake_prefix_path.ps1'
+[0.338s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/hook/cmake_prefix_path.dsv'
+[0.338s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/hook/cmake_prefix_path.sh'
+[0.340s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/lib'
+[0.340s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/bin'
+[0.340s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/lib/pkgconfig/pkg_02_pubs_and_subs.pc'
+[0.341s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/lib/python3.12/site-packages'
+[0.341s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/bin'
+[0.342s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/package.ps1'
+[0.343s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/package.dsv'
+[0.344s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/package.sh'
+[0.346s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/package.bash'
+[0.347s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/package.zsh'
+[0.348s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/colcon-core/packages/pkg_02_pubs_and_subs)
+[0.353s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pkg_05_networking)
+[0.353s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking' for CMake module files
+[0.354s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_05_networking' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_05_networking
+[0.355s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking' for CMake config files
+[0.356s] Level 1:colcon.colcon_core.shell:create_environment_hook('pkg_05_networking', 'cmake_prefix_path')
+[0.356s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/hook/cmake_prefix_path.ps1'
+[0.357s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/hook/cmake_prefix_path.dsv'
+[0.357s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/hook/cmake_prefix_path.sh'
+[0.358s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/bin'
+[0.359s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/lib/pkgconfig/pkg_05_networking.pc'
+[0.359s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/lib/python3.12/site-packages'
+[0.360s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/bin'
+[0.360s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/package.ps1'
+[0.361s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/package.dsv'
+[0.362s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/package.sh'
+[0.362s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/package.bash'
+[0.363s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/package.zsh'
+[0.364s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/colcon-core/packages/pkg_05_networking)
+[0.365s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pkg_05_networking)
+[0.365s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking' for CMake module files
+[0.367s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking' for CMake config files
+[0.367s] Level 1:colcon.colcon_core.shell:create_environment_hook('pkg_05_networking', 'cmake_prefix_path')
+[0.367s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/hook/cmake_prefix_path.ps1'
+[0.368s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/hook/cmake_prefix_path.dsv'
+[0.369s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/hook/cmake_prefix_path.sh'
+[0.370s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/bin'
+[0.370s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/lib/pkgconfig/pkg_05_networking.pc'
+[0.371s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/lib/python3.12/site-packages'
+[0.371s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/bin'
+[0.372s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/package.ps1'
+[0.373s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/package.dsv'
+[0.374s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/package.sh'
+[0.375s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/package.bash'
+[0.377s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/package.zsh'
+[0.378s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/colcon-core/packages/pkg_05_networking)
+[2.229s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_04_msgs' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_04_msgs -- -j12 -l12
+[2.231s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_04_msgs': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_04_msgs
+[2.331s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pkg_04_msgs)
+[2.331s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs' for CMake module files
+[2.332s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_04_msgs' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_04_msgs
+[2.333s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs' for CMake config files
+[2.334s] Level 1:colcon.colcon_core.shell:create_environment_hook('pkg_04_msgs', 'cmake_prefix_path')
+[2.334s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/hook/cmake_prefix_path.ps1'
+[2.335s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/hook/cmake_prefix_path.dsv'
+[2.335s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/hook/cmake_prefix_path.sh'
+[2.336s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib'
+[2.336s] Level 1:colcon.colcon_core.shell:create_environment_hook('pkg_04_msgs', 'ld_library_path_lib')
+[2.336s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/hook/ld_library_path_lib.ps1'
+[2.337s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/hook/ld_library_path_lib.dsv'
+[2.337s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/hook/ld_library_path_lib.sh'
+[2.338s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/bin'
+[2.338s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/pkgconfig/pkg_04_msgs.pc'
+[2.338s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages'
+[2.338s] Level 1:colcon.colcon_core.shell:create_environment_hook('pkg_04_msgs', 'pythonpath')
+[2.338s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/hook/pythonpath.ps1'
+[2.339s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/hook/pythonpath.dsv'
+[2.340s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/hook/pythonpath.sh'
+[2.340s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/bin'
+[2.341s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/package.ps1'
+[2.342s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/package.dsv'
+[2.342s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/package.sh'
+[2.343s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/package.bash'
+[2.344s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/package.zsh'
+[2.344s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/colcon-core/packages/pkg_04_msgs)
+[2.345s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pkg_04_msgs)
+[2.345s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs' for CMake module files
+[2.346s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs' for CMake config files
+[2.346s] Level 1:colcon.colcon_core.shell:create_environment_hook('pkg_04_msgs', 'cmake_prefix_path')
+[2.347s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/hook/cmake_prefix_path.ps1'
+[2.347s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/hook/cmake_prefix_path.dsv'
+[2.348s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/hook/cmake_prefix_path.sh'
+[2.348s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib'
+[2.349s] Level 1:colcon.colcon_core.shell:create_environment_hook('pkg_04_msgs', 'ld_library_path_lib')
+[2.349s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/hook/ld_library_path_lib.ps1'
+[2.349s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/hook/ld_library_path_lib.dsv'
+[2.350s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/hook/ld_library_path_lib.sh'
+[2.350s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/bin'
+[2.350s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/pkgconfig/pkg_04_msgs.pc'
+[2.351s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages'
+[2.351s] Level 1:colcon.colcon_core.shell:create_environment_hook('pkg_04_msgs', 'pythonpath')
+[2.351s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/hook/pythonpath.ps1'
+[2.352s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/hook/pythonpath.dsv'
+[2.352s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/hook/pythonpath.sh'
+[2.353s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/bin'
+[2.353s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/package.ps1'
+[2.354s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/package.dsv'
+[2.355s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/package.sh'
+[2.355s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/package.bash'
+[2.356s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/package.zsh'
+[2.356s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/colcon-core/packages/pkg_04_msgs)
+[3.629s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pkg_03_services)
+[3.629s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services' for CMake module files
+[3.631s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services' for CMake config files
+[3.631s] Level 1:colcon.colcon_core.shell:create_environment_hook('pkg_03_services', 'cmake_prefix_path')
+[3.632s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/hook/cmake_prefix_path.ps1'
+[3.632s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/hook/cmake_prefix_path.dsv'
+[3.633s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/hook/cmake_prefix_path.sh'
+[3.633s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib'
+[3.634s] Level 1:colcon.colcon_core.shell:create_environment_hook('pkg_03_services', 'ld_library_path_lib')
+[3.634s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/hook/ld_library_path_lib.ps1'
+[3.634s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/hook/ld_library_path_lib.dsv'
+[3.635s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/hook/ld_library_path_lib.sh'
+[3.636s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/bin'
+[3.636s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/pkgconfig/pkg_03_services.pc'
+[3.636s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/lib/python3.12/site-packages'
+[3.636s] Level 1:colcon.colcon_core.shell:create_environment_hook('pkg_03_services', 'pythonpath')
+[3.637s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/hook/pythonpath.ps1'
+[3.637s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/hook/pythonpath.dsv'
+[3.638s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/hook/pythonpath.sh'
+[3.639s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/bin'
+[3.639s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/package.ps1'
+[3.640s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/package.dsv'
+[3.641s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/package.sh'
+[3.641s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/package.bash'
+[3.642s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/pkg_03_services/package.zsh'
+[3.643s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services/share/colcon-core/packages/pkg_03_services)
+[3.645s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_03_services' returned '2': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_03_services -- -j12 -l12
+[4.862s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[4.863s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[4.863s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '2'
+[4.863s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[4.869s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[4.869s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[4.869s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[4.877s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[4.878s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/local_setup.ps1'
+[4.878s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/_local_setup_util_ps1.py'
+[4.880s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/setup.ps1'
+[4.880s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/local_setup.sh'
+[4.881s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/_local_setup_util_sh.py'
+[4.881s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/setup.sh'
+[4.882s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/local_setup.bash'
+[4.883s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/setup.bash'
+[4.883s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/local_setup.zsh'
+[4.884s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/setup.zsh'

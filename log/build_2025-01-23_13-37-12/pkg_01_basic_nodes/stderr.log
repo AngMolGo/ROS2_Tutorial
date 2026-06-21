@@ -1,0 +1,7 @@
+[01m[K/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_01_basic_nodes/src/simple_node_printer.cpp:5:10:[m[K [01;31m[Kfatal error: [m[Krclcpp/rclcpp.hpp: No such file or directory
+    5 | #include [01;31m[K"rclcpp/rclcpp.hpp"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/simple_node_printer_cpp.dir/build.make:76: CMakeFiles/simple_node_printer_cpp.dir/src/simple_node_printer.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/simple_node_printer_cpp.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

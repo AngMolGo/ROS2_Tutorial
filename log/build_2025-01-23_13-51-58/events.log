@@ -1,0 +1,117 @@
+[0.000000] (-) TimerEvent: {}
+[0.000516] (-) JobUnselected: {'identifier': 'pkg_02_pubs_and_subs'}
+[0.001092] (-) JobUnselected: {'identifier': 'pkg_03_services'}
+[0.001389] (-) JobUnselected: {'identifier': 'pkg_04_msgs'}
+[0.001431] (-) JobUnselected: {'identifier': 'pkg_05_networking'}
+[0.001456] (pkg_01_basic_nodes) JobQueued: {'identifier': 'pkg_01_basic_nodes', 'dependencies': OrderedDict()}
+[0.001482] (pkg_01_basic_nodes) JobStarted: {'identifier': 'pkg_01_basic_nodes'}
+[0.012528] (pkg_01_basic_nodes) JobProgress: {'identifier': 'pkg_01_basic_nodes', 'progress': 'cmake'}
+[0.014290] (pkg_01_basic_nodes) JobProgress: {'identifier': 'pkg_01_basic_nodes', 'progress': 'build'}
+[0.014332] (pkg_01_basic_nodes) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes', '--', '-j12', '-l12'], 'cwd': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'angmolgo', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/angmolgo', 'OLDPWD': '/home/angmolgo', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '1895', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'angmolgo', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'angmolgo', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/Acer-AngMol-Ubu:@/tmp/.ICE-unix/1862,unix/Acer-AngMol-Ubu:/tmp/.ICE-unix/1862', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/73104f5d_c159_44f0_8df1_122e8ea13c78', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.106', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_01_basic_nodes:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_01_basic_nodes:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.044991] (pkg_01_basic_nodes) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.3 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.100037] (-) TimerEvent: {}
+[0.200499] (-) TimerEvent: {}
+[0.301076] (-) TimerEvent: {}
+[0.401609] (-) TimerEvent: {}
+[0.502013] (-) TimerEvent: {}
+[0.547693] (pkg_01_basic_nodes) StdoutLine: {'line': b'-- Found rclpy: 7.1.3 (/opt/ros/jazzy/share/rclpy/cmake)\n'}
+[0.548045] (pkg_01_basic_nodes) StdoutLine: {'line': b'-- Found rclcpp: 28.1.6 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[0.578968] (pkg_01_basic_nodes) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.590289] (pkg_01_basic_nodes) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.602111] (-) TimerEvent: {}
+[0.605308] (pkg_01_basic_nodes) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.623275] (pkg_01_basic_nodes) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.697836] (pkg_01_basic_nodes) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.1 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[0.699746] (pkg_01_basic_nodes) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.1 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.702217] (-) TimerEvent: {}
+[0.774724] (pkg_01_basic_nodes) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.802331] (-) TimerEvent: {}
+[0.902571] (-) TimerEvent: {}
+[0.951869] (pkg_01_basic_nodes) StdoutLine: {'line': b'-- Configuring done (0.9s)\n'}
+[0.968845] (pkg_01_basic_nodes) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[0.976973] (pkg_01_basic_nodes) StdoutLine: {'line': b'-- Build files have been written to: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes\n'}
+[1.002722] (-) TimerEvent: {}
+[1.026205] (pkg_01_basic_nodes) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/simple_node_printer_cpp.dir/src/simple_node_printer.cpp.o\x1b[0m\n'}
+[1.102873] (-) TimerEvent: {}
+[1.203440] (-) TimerEvent: {}
+[1.303780] (-) TimerEvent: {}
+[1.404087] (-) TimerEvent: {}
+[1.504417] (-) TimerEvent: {}
+[1.604770] (-) TimerEvent: {}
+[1.705112] (-) TimerEvent: {}
+[1.805437] (-) TimerEvent: {}
+[1.905728] (-) TimerEvent: {}
+[2.006046] (-) TimerEvent: {}
+[2.106346] (-) TimerEvent: {}
+[2.206669] (-) TimerEvent: {}
+[2.306991] (-) TimerEvent: {}
+[2.407285] (-) TimerEvent: {}
+[2.507649] (-) TimerEvent: {}
+[2.607987] (-) TimerEvent: {}
+[2.708301] (-) TimerEvent: {}
+[2.808647] (-) TimerEvent: {}
+[2.908980] (-) TimerEvent: {}
+[3.009291] (-) TimerEvent: {}
+[3.109582] (-) TimerEvent: {}
+[3.209962] (-) TimerEvent: {}
+[3.310279] (-) TimerEvent: {}
+[3.410623] (-) TimerEvent: {}
+[3.508127] (pkg_01_basic_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_01_basic_nodes/src/simple_node_printer.cpp:32:21:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstd_msgs\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.508359] (pkg_01_basic_nodes) StderrLine: {'line': b'   32 |   rclcpp::Publisher<\x1b[01;31m\x1b[Kstd_msgs\x1b[m\x1b[K::msg::String>::SharedPtr publisher_;\n'}
+[3.508629] (pkg_01_basic_nodes) StderrLine: {'line': b'      |                     \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[3.508967] (pkg_01_basic_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_01_basic_nodes/src/simple_node_printer.cpp:32:42:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[3.509103] (pkg_01_basic_nodes) StderrLine: {'line': b'   32 |   rclcpp::Publisher<std_msgs::msg::String\x1b[01;31m\x1b[K>\x1b[m\x1b[K::SharedPtr publisher_;\n'}
+[3.509230] (pkg_01_basic_nodes) StderrLine: {'line': b'      |                                          \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[3.509355] (pkg_01_basic_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_01_basic_nodes/src/simple_node_printer.cpp:32:45:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 at end of member declaration\n'}
+[3.509484] (pkg_01_basic_nodes) StderrLine: {'line': b'   32 |   rclcpp::Publisher<std_msgs::msg::String>::\x1b[01;31m\x1b[KSharedPtr\x1b[m\x1b[K publisher_;\n'}
+[3.509648] (pkg_01_basic_nodes) StderrLine: {'line': b'      |                                             \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[3.509802] (pkg_01_basic_nodes) StderrLine: {'line': b'      |                                                      \x1b[32m\x1b[K;\x1b[m\x1b[K\n'}
+[3.510724] (-) TimerEvent: {}
+[3.510961] (pkg_01_basic_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_01_basic_nodes/src/simple_node_printer.cpp:32:55:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kpublisher_\x1b[m\x1b[K\xe2\x80\x99 does not name a type; did you mean \xe2\x80\x98\x1b[01m\x1b[Krmw_publisher_t\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[3.511159] (pkg_01_basic_nodes) StderrLine: {'line': b'   32 |   rclcpp::Publisher<std_msgs::msg::String>::SharedPtr \x1b[01;31m\x1b[Kpublisher_\x1b[m\x1b[K;\n'}
+[3.511306] (pkg_01_basic_nodes) StderrLine: {'line': b'      |                                                       \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.511473] (pkg_01_basic_nodes) StderrLine: {'line': b'      |                                                       \x1b[32m\x1b[Krmw_publisher_t\x1b[m\x1b[K\n'}
+[3.520678] (pkg_01_basic_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_01_basic_nodes/src/simple_node_printer.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KMinimalPublisher::\x1b[01;32m\x1b[KMinimalPublisher\x1b[m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.520898] (pkg_01_basic_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_01_basic_nodes/src/simple_node_printer.cpp:19:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kpublisher_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Krmw_publisher_t\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[3.521031] (pkg_01_basic_nodes) StderrLine: {'line': b'   19 |     \x1b[01;31m\x1b[Kpublisher_\x1b[m\x1b[K = this->create_publisher<std_msgs::msg::String>("topic", 10);\n'}
+[3.521169] (pkg_01_basic_nodes) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.521286] (pkg_01_basic_nodes) StderrLine: {'line': b'      |     \x1b[32m\x1b[Krmw_publisher_t\x1b[m\x1b[K\n'}
+[3.527411] (pkg_01_basic_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_01_basic_nodes/src/simple_node_printer.cpp:19:41:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstd_msgs\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.527920] (pkg_01_basic_nodes) StderrLine: {'line': b'   19 |     publisher_ = this->create_publisher<\x1b[01;31m\x1b[Kstd_msgs\x1b[m\x1b[K::msg::String>("topic", 10);\n'}
+[3.528170] (pkg_01_basic_nodes) StderrLine: {'line': b'      |                                         \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[3.528318] (pkg_01_basic_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_01_basic_nodes/src/simple_node_printer.cpp:19:24:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kparse error in template argument list\n'}
+[3.528499] (pkg_01_basic_nodes) StderrLine: {'line': b'   19 |     publisher_ = this->\x1b[01;31m\x1b[Kcreate_publisher<std_msgs::msg::String>\x1b[m\x1b[K("topic", 10);\n'}
+[3.528876] (pkg_01_basic_nodes) StderrLine: {'line': b'      |                        \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.529027] (pkg_01_basic_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_01_basic_nodes/src/simple_node_printer.cpp:19:63:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[KMinimalPublisher::create_publisher<<expression error> >(const char [6], int)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.529165] (pkg_01_basic_nodes) StderrLine: {'line': b'   19 |     publisher_ = \x1b[01;31m\x1b[Kthis->create_publisher<std_msgs::msg::String>("topic", 10)\x1b[m\x1b[K;\n'}
+[3.529301] (pkg_01_basic_nodes) StderrLine: {'line': b'      |                  \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.529519] (pkg_01_basic_nodes) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28\x1b[m\x1b[K,\n'}
+[3.529721] (pkg_01_basic_nodes) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:22\x1b[m\x1b[K,\n'}
+[3.529854] (pkg_01_basic_nodes) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:172\x1b[m\x1b[K,\n'}
+[3.529986] (pkg_01_basic_nodes) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_01_basic_nodes/src/simple_node_printer.cpp:5\x1b[m\x1b[K:\n'}
+[3.530116] (pkg_01_basic_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::\x1b[01;32m\x1b[Kcreate_publisher\x1b[m\x1b[K(const std::string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.530262] (pkg_01_basic_nodes) StderrLine: {'line': b'  197 |   \x1b[01;36m\x1b[Kcreate_publisher\x1b[m\x1b[K(\n'}
+[3.530406] (pkg_01_basic_nodes) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.530547] (pkg_01_basic_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:197:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[3.530755] (pkg_01_basic_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_01_basic_nodes/src/simple_node_printer.cpp:19:63:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[3.530913] (pkg_01_basic_nodes) StderrLine: {'line': b'   19 |     publisher_ = \x1b[01;31m\x1b[Kthis->create_publisher<std_msgs::msg::String>("topic", 10)\x1b[m\x1b[K;\n'}
+[3.531057] (pkg_01_basic_nodes) StderrLine: {'line': b'      |                  \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.531200] (pkg_01_basic_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_01_basic_nodes/src/simple_node_printer.cpp:\x1b[m\x1b[K In lambda function:\n'}
+[3.531342] (pkg_01_basic_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_01_basic_nodes/src/simple_node_printer.cpp:22:24:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstd_msgs\x1b[m\x1b[K\xe2\x80\x99 is not a class, namespace, or enumeration\n'}
+[3.531505] (pkg_01_basic_nodes) StderrLine: {'line': b'   22 |         auto message = \x1b[01;31m\x1b[Kstd_msgs\x1b[m\x1b[K::msg::String();\n'}
+[3.531670] (pkg_01_basic_nodes) StderrLine: {'line': b'      |                        \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[3.531822] (pkg_01_basic_nodes) StderrLine: {'line': b'\x1b[01m\x1b[K/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_01_basic_nodes/src/simple_node_printer.cpp:25:15:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass MinimalPublisher\x1b[m\x1b[K\xe2\x80\x99 has no member named \xe2\x80\x98\x1b[01m\x1b[Kpublisher_\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.531975] (pkg_01_basic_nodes) StderrLine: {'line': b'   25 |         this->\x1b[01;31m\x1b[Kpublisher_\x1b[m\x1b[K->publish(message);\n'}
+[3.532121] (pkg_01_basic_nodes) StderrLine: {'line': b'      |               \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.610821] (-) TimerEvent: {}
+[3.711141] (-) TimerEvent: {}
+[3.811453] (-) TimerEvent: {}
+[3.911747] (-) TimerEvent: {}
+[4.012043] (-) TimerEvent: {}
+[4.112364] (-) TimerEvent: {}
+[4.175846] (pkg_01_basic_nodes) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/simple_node_printer_cpp.dir/build.make:76: CMakeFiles/simple_node_printer_cpp.dir/src/simple_node_printer.cpp.o] Error 1\n'}
+[4.176247] (pkg_01_basic_nodes) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/simple_node_printer_cpp.dir/all] Error 2\n'}
+[4.176531] (pkg_01_basic_nodes) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[4.179042] (pkg_01_basic_nodes) CommandEnded: {'returncode': 2}
+[4.192139] (pkg_01_basic_nodes) JobEnded: {'identifier': 'pkg_01_basic_nodes', 'rc': 2}
+[4.193885] (-) EventReactorShutdown: {}

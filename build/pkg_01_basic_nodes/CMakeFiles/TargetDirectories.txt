@@ -1,0 +1,11 @@
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes/CMakeFiles/uninstall.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes/CMakeFiles/pkg_01_basic_nodes_uninstall.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes/CMakeFiles/simple_node_printer_cpp.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes/CMakeFiles/param_node_printer_cpp.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes/CMakeFiles/test.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes/CMakeFiles/edit_cache.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes/CMakeFiles/rebuild_cache.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes/CMakeFiles/list_install_components.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes/CMakeFiles/install.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes/CMakeFiles/install/local.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes/CMakeFiles/install/strip.dir

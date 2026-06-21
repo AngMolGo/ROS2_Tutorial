@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-8c5aa1247578fcdcbe6f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "pkg_03_services__py",
+					"jsonFile" : "directory-pkg_03_services__py-4737bbf859a1df2e974c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_03_services/pkg_03_services__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "pkg_03_services",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_pkg_03_services_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_pkg_03_services_egg-dc2ab86776f3e09469bb.json",
+					"name" : "ament_cmake_python_build_pkg_03_services_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_pkg_03_services::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_pkg_03_services-c62ea5d143a31cf73ecf.json",
+					"name" : "ament_cmake_python_copy_pkg_03_services",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pkg_03_services::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pkg_03_services-c1a12ed78e011809a293.json",
+					"name" : "pkg_03_services",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pkg_03_services__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pkg_03_services__cpp-9dde921bc4bfe0044966.json",
+					"name" : "pkg_03_services__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "pkg_03_services__py::@0362dcd8cf23384482a5",
+					"jsonFile" : "target-pkg_03_services__py-6749542630cd9fa4b242.json",
+					"name" : "pkg_03_services__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pkg_03_services__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pkg_03_services__rosidl_generator_c-d2d2e0fd38a663e7c6fd.json",
+					"name" : "pkg_03_services__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pkg_03_services__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pkg_03_services__rosidl_generator_py-a7a283129cb39409e0ce.json",
+					"name" : "pkg_03_services__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pkg_03_services__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pkg_03_services__rosidl_generator_type_description-428d636536dcfa51ce88.json",
+					"name" : "pkg_03_services__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pkg_03_services__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pkg_03_services__rosidl_typesupport_c-3ac94387815d6abaa5e4.json",
+					"name" : "pkg_03_services__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pkg_03_services__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pkg_03_services__rosidl_typesupport_cpp-6cc68120bfd0aa7e5529.json",
+					"name" : "pkg_03_services__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pkg_03_services__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pkg_03_services__rosidl_typesupport_fastrtps_c-432a7b2e633adf9857f4.json",
+					"name" : "pkg_03_services__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pkg_03_services__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pkg_03_services__rosidl_typesupport_fastrtps_cpp-3ce13434750b68f630ec.json",
+					"name" : "pkg_03_services__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pkg_03_services__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pkg_03_services__rosidl_typesupport_introspection_c-45638d0b11d1eeb078b4.json",
+					"name" : "pkg_03_services__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pkg_03_services__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pkg_03_services__rosidl_typesupport_introspection_cpp-42bf75fdacb02e68266e.json",
+					"name" : "pkg_03_services__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pkg_03_services_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pkg_03_services_s__rosidl_typesupport_c-577f7f1025dc5a07605e.json",
+					"name" : "pkg_03_services_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pkg_03_services_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pkg_03_services_s__rosidl_typesupport_fastrtps_c-e588e25ea3c6fac16ced.json",
+					"name" : "pkg_03_services_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pkg_03_services_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pkg_03_services_s__rosidl_typesupport_introspection_c-5894193b84bdd38c59c4.json",
+					"name" : "pkg_03_services_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pkg_03_services_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pkg_03_services_uninstall-faba79f37c4e50997f4f.json",
+					"name" : "pkg_03_services_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-171d12e84ffbe026f042.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_03_services",
+		"source" : "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_03_services"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

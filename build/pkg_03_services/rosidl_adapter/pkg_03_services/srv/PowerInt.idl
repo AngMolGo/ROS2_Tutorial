@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from pkg_03_services/srv/PowerInt.srv
+// generated code does not contain a copyright notice
+
+
+module pkg_03_services {
+  module srv {
+    struct PowerInt_Request {
+      uint64 base;
+
+      uint64 exponent;
+    };
+    struct PowerInt_Response {
+      uint64 result;
+    };
+  };
+};

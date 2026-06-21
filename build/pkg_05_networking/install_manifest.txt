@@ -1,0 +1,15 @@
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/ament_index/resource_index/package_run_dependencies/pkg_05_networking
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/ament_index/resource_index/parent_prefix_path/pkg_05_networking
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/environment/ament_prefix_path.sh
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/environment/ament_prefix_path.dsv
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/environment/path.sh
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/environment/path.dsv
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/local_setup.bash
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/local_setup.sh
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/local_setup.zsh
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/local_setup.dsv
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/package.dsv
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/ament_index/resource_index/packages/pkg_05_networking
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/cmake/pkg_05_networkingConfig.cmake
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/cmake/pkg_05_networkingConfig-version.cmake
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/package.xml

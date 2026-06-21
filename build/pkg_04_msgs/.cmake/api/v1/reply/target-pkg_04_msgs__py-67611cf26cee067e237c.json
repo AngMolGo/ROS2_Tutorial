@@ -1,0 +1,79 @@
+{
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_custom_target"
+		],
+		"files" : 
+		[
+			"/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_04_msgs/pkg_04_msgs__py/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 36,
+				"parent" : 0
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"id" : "pkg_04_msgs::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "pkg_04_msgs__py::@7ee07a4d83a42ad16358",
+	"name" : "pkg_04_msgs__py",
+	"paths" : 
+	{
+		"build" : "pkg_04_msgs__py",
+		"source" : "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_04_msgs/pkg_04_msgs__py"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				1,
+				2
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_04_msgs/pkg_04_msgs__py/CMakeFiles/pkg_04_msgs__py",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_04_msgs/pkg_04_msgs__py/CMakeFiles/pkg_04_msgs__py.rule",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_04_msgs/rosidl_generator_py/pkg_04_msgs/_pkg_04_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.rule",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "UTILITY"
+}

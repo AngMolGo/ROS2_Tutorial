@@ -1,0 +1,12 @@
+# Para ejecutar los parámetros a un solo nodo se ejecuta el comando:
+# "$ ros2 param load <node> <.yaml path>"
+
+# Parámetros para el nodo /param_node_printer_cpp
+param_node_printer_cpp:
+  ros__parameters:
+    my_parameter: "tierra"
+
+# Parámetros para el nodo /param_node_printer_py
+param_node_printer_py:
+  ros__parameters:
+    my_parameter: "tierra"

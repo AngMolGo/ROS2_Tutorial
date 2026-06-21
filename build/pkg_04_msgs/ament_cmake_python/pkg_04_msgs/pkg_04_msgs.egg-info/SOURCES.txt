@@ -1,0 +1,8 @@
+setup.py
+pkg_04_msgs/__init__.py
+pkg_04_msgs.egg-info/PKG-INFO
+pkg_04_msgs.egg-info/SOURCES.txt
+pkg_04_msgs.egg-info/dependency_links.txt
+pkg_04_msgs.egg-info/top_level.txt
+pkg_04_msgs/msg/__init__.py
+pkg_04_msgs/msg/_promedio.py

@@ -1,0 +1,322 @@
+[0.000000] (-) TimerEvent: {}
+[0.000234] (-) JobUnselected: {'identifier': 'pkg_01_basic_nodes'}
+[0.000323] (-) JobUnselected: {'identifier': 'pkg_02_pubs_and_subs'}
+[0.000347] (-) JobUnselected: {'identifier': 'pkg_03_services'}
+[0.000366] (-) JobUnselected: {'identifier': 'pkg_05_networking'}
+[0.000386] (pkg_04_msgs) JobQueued: {'identifier': 'pkg_04_msgs', 'dependencies': OrderedDict()}
+[0.001419] (pkg_04_msgs) JobStarted: {'identifier': 'pkg_04_msgs'}
+[0.012343] (pkg_04_msgs) JobProgress: {'identifier': 'pkg_04_msgs', 'progress': 'cmake'}
+[0.013338] (pkg_04_msgs) JobProgress: {'identifier': 'pkg_04_msgs', 'progress': 'build'}
+[0.014248] (pkg_04_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_04_msgs', '--', '-j12', '-l12'], 'cwd': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_04_msgs', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'angmolgo', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/angmolgo', 'OLDPWD': '/home/angmolgo', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '1970', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'angmolgo', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'angmolgo', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/Acer-AngMol-Ubu:@/tmp/.ICE-unix/1938,unix/Acer-AngMol-Ubu:/tmp/.ICE-unix/1938', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/c646ced6_0a4f_4b1b_8c74_904890756c40', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.96', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_04_msgs', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.043289] (pkg_04_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.3 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.099731] (-) TimerEvent: {}
+[0.200090] (-) TimerEvent: {}
+[0.300643] (-) TimerEvent: {}
+[0.401215] (-) TimerEvent: {}
+[0.501776] (-) TimerEvent: {}
+[0.602257] (-) TimerEvent: {}
+[0.673637] (pkg_04_msgs) StdoutLine: {'line': b'-- Found rclpy: 7.1.3 (/opt/ros/jazzy/share/rclpy/cmake)\n'}
+[0.675963] (pkg_04_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[0.683730] (pkg_04_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.702369] (-) TimerEvent: {}
+[0.771272] (pkg_04_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.802486] (-) TimerEvent: {}
+[0.848729] (pkg_04_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.5 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[0.855493] (pkg_04_msgs) StdoutLine: {'line': b'-- Found builtin_interfaces: 2.0.2 (/opt/ros/jazzy/share/builtin_interfaces/cmake)\n'}
+[0.902611] (-) TimerEvent: {}
+[1.002965] (-) TimerEvent: {}
+[1.103494] (-) TimerEvent: {}
+[1.204019] (-) TimerEvent: {}
+[1.304568] (-) TimerEvent: {}
+[1.405111] (-) TimerEvent: {}
+[1.505601] (-) TimerEvent: {}
+[1.605856] (-) TimerEvent: {}
+[1.706150] (-) TimerEvent: {}
+[1.806459] (-) TimerEvent: {}
+[1.906850] (-) TimerEvent: {}
+[2.007327] (-) TimerEvent: {}
+[2.089816] (pkg_04_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[2.107480] (-) TimerEvent: {}
+[2.207894] (-) TimerEvent: {}
+[2.308445] (-) TimerEvent: {}
+[2.409026] (-) TimerEvent: {}
+[2.509598] (-) TimerEvent: {}
+[2.610149] (-) TimerEvent: {}
+[2.710626] (-) TimerEvent: {}
+[2.811486] (-) TimerEvent: {}
+[2.911775] (-) TimerEvent: {}
+[3.012088] (-) TimerEvent: {}
+[3.112630] (-) TimerEvent: {}
+[3.213121] (-) TimerEvent: {}
+[3.214378] (pkg_04_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.313254] (-) TimerEvent: {}
+[3.413509] (-) TimerEvent: {}
+[3.513799] (-) TimerEvent: {}
+[3.614144] (-) TimerEvent: {}
+[3.714619] (-) TimerEvent: {}
+[3.815361] (-) TimerEvent: {}
+[3.915858] (-) TimerEvent: {}
+[4.016183] (-) TimerEvent: {}
+[4.111424] (pkg_04_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.116317] (pkg_04_msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[4.116455] (-) TimerEvent: {}
+[4.216679] (-) TimerEvent: {}
+[4.317033] (-) TimerEvent: {}
+[4.334308] (pkg_04_msgs) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3  \n'}
+[4.417197] (-) TimerEvent: {}
+[4.517545] (-) TimerEvent: {}
+[4.617875] (-) TimerEvent: {}
+[4.718304] (-) TimerEvent: {}
+[4.818852] (-) TimerEvent: {}
+[4.919384] (-) TimerEvent: {}
+[5.019684] (-) TimerEvent: {}
+[5.119995] (-) TimerEvent: {}
+[5.220312] (-) TimerEvent: {}
+[5.300672] (pkg_04_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[5.320416] (-) TimerEvent: {}
+[5.339018] (pkg_04_msgs) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.1 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[5.366314] (pkg_04_msgs) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[5.366561] (pkg_04_msgs) StdoutLine: {'line': b"-- Configured 'flake8' exclude dirs and/or files: \n"}
+[5.367909] (pkg_04_msgs) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[5.369007] (pkg_04_msgs) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[5.372234] (pkg_04_msgs) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[5.379273] (pkg_04_msgs) StdoutLine: {'line': b'-- Configuring done (5.3s)\n'}
+[5.420590] (-) TimerEvent: {}
+[5.495736] (pkg_04_msgs) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[5.518340] (pkg_04_msgs) StdoutLine: {'line': b'-- Build files have been written to: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_04_msgs\n'}
+[5.520691] (-) TimerEvent: {}
+[5.560126] (pkg_04_msgs) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[5.570577] (pkg_04_msgs) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_copy_pkg_04_msgs\n'}
+[5.620825] (-) TimerEvent: {}
+[5.721080] (-) TimerEvent: {}
+[5.817538] (pkg_04_msgs) StdoutLine: {'line': b'[  2%] Built target pkg_04_msgs__rosidl_generator_type_description\n'}
+[5.821175] (-) TimerEvent: {}
+[5.832392] (pkg_04_msgs) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[5.846992] (pkg_04_msgs) StdoutLine: {'line': b'[  8%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[5.917058] (pkg_04_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[5.918297] (pkg_04_msgs) StdoutLine: {'line': b'creating pkg_04_msgs.egg-info\n'}
+[5.921262] (-) TimerEvent: {}
+[5.951253] (pkg_04_msgs) StdoutLine: {'line': b'writing pkg_04_msgs.egg-info/PKG-INFO\n'}
+[5.951686] (pkg_04_msgs) StdoutLine: {'line': b'writing dependency_links to pkg_04_msgs.egg-info/dependency_links.txt\n'}
+[5.951980] (pkg_04_msgs) StdoutLine: {'line': b'writing top-level names to pkg_04_msgs.egg-info/top_level.txt\n'}
+[5.952252] (pkg_04_msgs) StdoutLine: {'line': b"writing manifest file 'pkg_04_msgs.egg-info/SOURCES.txt'\n"}
+[6.021365] (-) TimerEvent: {}
+[6.050376] (pkg_04_msgs) StdoutLine: {'line': b"reading manifest file 'pkg_04_msgs.egg-info/SOURCES.txt'\n"}
+[6.051162] (pkg_04_msgs) StdoutLine: {'line': b"writing manifest file 'pkg_04_msgs.egg-info/SOURCES.txt'\n"}
+[6.083872] (pkg_04_msgs) StdoutLine: {'line': b'[  8%] Built target ament_cmake_python_build_pkg_04_msgs_egg\n'}
+[6.121494] (-) TimerEvent: {}
+[6.161828] (pkg_04_msgs) StdoutLine: {'line': b'[  8%] Built target pkg_04_msgs__cpp\n'}
+[6.189405] (pkg_04_msgs) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/pkg_04_msgs__rosidl_generator_c.dir/rosidl_generator_c/pkg_04_msgs/msg/detail/promedio__functions.c.o\x1b[0m\n'}
+[6.189621] (pkg_04_msgs) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/pkg_04_msgs__rosidl_generator_c.dir/rosidl_generator_c/pkg_04_msgs/msg/detail/promedio__description.c.o\x1b[0m\n'}
+[6.189744] (pkg_04_msgs) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/pkg_04_msgs__rosidl_generator_c.dir/rosidl_generator_c/pkg_04_msgs/msg/detail/promedio__type_support.c.o\x1b[0m\n'}
+[6.221632] (-) TimerEvent: {}
+[6.321968] (-) TimerEvent: {}
+[6.341122] (pkg_04_msgs) StdoutLine: {'line': b'[ 20%] \x1b[32m\x1b[1mLinking C shared library libpkg_04_msgs__rosidl_generator_c.so\x1b[0m\n'}
+[6.418490] (pkg_04_msgs) StdoutLine: {'line': b'[ 20%] Built target pkg_04_msgs__rosidl_generator_c\n'}
+[6.422108] (-) TimerEvent: {}
+[6.438942] (pkg_04_msgs) StdoutLine: {'line': b'[ 26%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[6.439571] (pkg_04_msgs) StdoutLine: {'line': b'[ 26%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[6.439987] (pkg_04_msgs) StdoutLine: {'line': b'[ 32%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[6.440492] (pkg_04_msgs) StdoutLine: {'line': b'[ 32%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[6.440972] (pkg_04_msgs) StdoutLine: {'line': b'[ 35%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[6.441369] (pkg_04_msgs) StdoutLine: {'line': b'[ 38%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[6.522245] (-) TimerEvent: {}
+[6.622666] (-) TimerEvent: {}
+[6.723067] (-) TimerEvent: {}
+[6.816358] (pkg_04_msgs) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/pkg_04_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/pkg_04_msgs/msg/promedio__type_support.cpp.o\x1b[0m\n'}
+[6.818003] (pkg_04_msgs) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object CMakeFiles/pkg_04_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/pkg_04_msgs/msg/promedio__type_support.cpp.o\x1b[0m\n'}
+[6.823180] (-) TimerEvent: {}
+[6.844914] (pkg_04_msgs) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/pkg_04_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/pkg_04_msgs/msg/detail/promedio__type_support.cpp.o\x1b[0m\n'}
+[6.845341] (pkg_04_msgs) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding C object CMakeFiles/pkg_04_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/pkg_04_msgs/msg/detail/promedio__type_support.c.o\x1b[0m\n'}
+[6.870000] (pkg_04_msgs) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/pkg_04_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/pkg_04_msgs/msg/detail/dds_fastrtps/promedio__type_support.cpp.o\x1b[0m\n'}
+[6.875534] (pkg_04_msgs) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding CXX object CMakeFiles/pkg_04_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/pkg_04_msgs/msg/detail/promedio__type_support_c.cpp.o\x1b[0m\n'}
+[6.909103] (pkg_04_msgs) StdoutLine: {'line': b'[ 58%] \x1b[32m\x1b[1mLinking C shared library libpkg_04_msgs__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[6.923295] (-) TimerEvent: {}
+[6.953918] (pkg_04_msgs) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking CXX shared library libpkg_04_msgs__rosidl_typesupport_c.so\x1b[0m\n'}
+[6.954302] (pkg_04_msgs) StdoutLine: {'line': b'[ 61%] Built target pkg_04_msgs__rosidl_typesupport_introspection_c\n'}
+[7.014715] (pkg_04_msgs) StdoutLine: {'line': b'[ 61%] Built target pkg_04_msgs__rosidl_typesupport_c\n'}
+[7.023420] (-) TimerEvent: {}
+[7.123688] (-) TimerEvent: {}
+[7.224035] (-) TimerEvent: {}
+[7.308583] (pkg_04_msgs) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking CXX shared library libpkg_04_msgs__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[7.324148] (-) TimerEvent: {}
+[7.368623] (pkg_04_msgs) StdoutLine: {'line': b'[ 64%] Built target pkg_04_msgs__rosidl_typesupport_cpp\n'}
+[7.421952] (pkg_04_msgs) StdoutLine: {'line': b'[ 67%] \x1b[32m\x1b[1mLinking CXX shared library libpkg_04_msgs__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[7.424268] (-) TimerEvent: {}
+[7.523176] (pkg_04_msgs) StdoutLine: {'line': b'[ 67%] Built target pkg_04_msgs__rosidl_typesupport_introspection_cpp\n'}
+[7.524353] (-) TimerEvent: {}
+[7.587629] (pkg_04_msgs) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX shared library libpkg_04_msgs__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[7.597641] (pkg_04_msgs) StdoutLine: {'line': b'[ 73%] \x1b[32m\x1b[1mLinking CXX shared library libpkg_04_msgs__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[7.624494] (-) TimerEvent: {}
+[7.694125] (pkg_04_msgs) StdoutLine: {'line': b'[ 73%] Built target pkg_04_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[7.700501] (pkg_04_msgs) StdoutLine: {'line': b'[ 73%] Built target pkg_04_msgs__rosidl_typesupport_fastrtps_c\n'}
+[7.724626] (-) TimerEvent: {}
+[7.726496] (pkg_04_msgs) StdoutLine: {'line': b'[ 73%] Built target pkg_04_msgs\n'}
+[7.754916] (pkg_04_msgs) StdoutLine: {'line': b'[ 76%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[7.824817] (-) TimerEvent: {}
+[7.925244] (-) TimerEvent: {}
+[8.025532] (-) TimerEvent: {}
+[8.119507] (pkg_04_msgs) StdoutLine: {'line': b'[ 76%] Built target pkg_04_msgs__py\n'}
+[8.125647] (-) TimerEvent: {}
+[8.143808] (pkg_04_msgs) StdoutLine: {'line': b'[ 79%] \x1b[32mBuilding C object CMakeFiles/pkg_04_msgs__rosidl_generator_py.dir/rosidl_generator_py/pkg_04_msgs/msg/_promedio_s.c.o\x1b[0m\n'}
+[8.225791] (-) TimerEvent: {}
+[8.326103] (-) TimerEvent: {}
+[8.377695] (pkg_04_msgs) StdoutLine: {'line': b'[ 82%] \x1b[32m\x1b[1mLinking C shared library libpkg_04_msgs__rosidl_generator_py.so\x1b[0m\n'}
+[8.426280] (-) TimerEvent: {}
+[8.469663] (pkg_04_msgs) StdoutLine: {'line': b'[ 82%] Built target pkg_04_msgs__rosidl_generator_py\n'}
+[8.526488] (-) TimerEvent: {}
+[8.549256] (pkg_04_msgs) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/pkg_04_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/pkg_04_msgs/_pkg_04_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[8.550080] (pkg_04_msgs) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/pkg_04_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/pkg_04_msgs/_pkg_04_msgs_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[8.550640] (pkg_04_msgs) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/pkg_04_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/pkg_04_msgs/_pkg_04_msgs_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[8.626614] (-) TimerEvent: {}
+[8.726873] (-) TimerEvent: {}
+[8.734385] (pkg_04_msgs) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/pkg_04_msgs/pkg_04_msgs_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[8.736701] (pkg_04_msgs) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/pkg_04_msgs/pkg_04_msgs_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[8.743505] (pkg_04_msgs) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/pkg_04_msgs/pkg_04_msgs_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[8.777745] (pkg_04_msgs) StdoutLine: {'line': b'[100%] Built target pkg_04_msgs_s__rosidl_typesupport_c\n'}
+[8.779674] (pkg_04_msgs) StdoutLine: {'line': b'[100%] Built target pkg_04_msgs_s__rosidl_typesupport_introspection_c\n'}
+[8.787898] (pkg_04_msgs) StdoutLine: {'line': b'[100%] Built target pkg_04_msgs_s__rosidl_typesupport_fastrtps_c\n'}
+[8.804113] (pkg_04_msgs) CommandEnded: {'returncode': 0}
+[8.804664] (pkg_04_msgs) JobProgress: {'identifier': 'pkg_04_msgs', 'progress': 'install'}
+[8.816591] (pkg_04_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_04_msgs'], 'cwd': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_04_msgs', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'angmolgo', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/angmolgo', 'OLDPWD': '/home/angmolgo', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '1970', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'angmolgo', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'angmolgo', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/Acer-AngMol-Ubu:@/tmp/.ICE-unix/1938,unix/Acer-AngMol-Ubu:/tmp/.ICE-unix/1938', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/c646ced6_0a4f_4b1b_8c74_904890756c40', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.96', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_04_msgs', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[8.826952] (-) TimerEvent: {}
+[8.827523] (pkg_04_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[8.827771] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/pkg_04_msgs/pub_node_msgs\n'}
+[8.828010] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/pkg_04_msgs/sus_node_msgs\n'}
+[8.828313] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/ament_index/resource_index/rosidl_interfaces/pkg_04_msgs\n'}
+[8.828609] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/msg/Promedio.json\n'}
+[8.829033] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs\n'}
+[8.829647] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg\n'}
+[8.829871] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/promedio.h\n'}
+[8.830214] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/detail\n'}
+[8.830379] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/detail/promedio__functions.c\n'}
+[8.830641] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/detail/promedio__struct.h\n'}
+[8.830872] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/detail/promedio__type_support.h\n'}
+[8.831220] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/detail/promedio__type_support.c\n'}
+[8.831433] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/detail/promedio__functions.h\n'}
+[8.831673] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/detail/promedio__description.c\n'}
+[8.831919] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[8.832303] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/environment/library_path.sh\n'}
+[8.832511] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/environment/library_path.dsv\n'}
+[8.832778] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/libpkg_04_msgs__rosidl_generator_c.so\n'}
+[8.833691] (pkg_04_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/libpkg_04_msgs__rosidl_generator_c.so" to ""\n'}
+[8.833928] (pkg_04_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs\n'}
+[8.834050] (pkg_04_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg\n'}
+[8.834283] (pkg_04_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/detail\n'}
+[8.834406] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/detail/promedio__rosidl_typesupport_fastrtps_c.h\n'}
+[8.834534] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[8.834743] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/libpkg_04_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[8.835155] (pkg_04_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/libpkg_04_msgs__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[8.835385] (pkg_04_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs\n'}
+[8.835528] (pkg_04_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg\n'}
+[8.835638] (pkg_04_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/detail\n'}
+[8.835748] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/detail/promedio__rosidl_typesupport_introspection_c.h\n'}
+[8.835931] (pkg_04_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/detail/promedio__type_support.c\n'}
+[8.836036] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[8.836137] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/libpkg_04_msgs__rosidl_typesupport_introspection_c.so\n'}
+[8.836456] (pkg_04_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/libpkg_04_msgs__rosidl_typesupport_introspection_c.so" to ""\n'}
+[8.836633] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/libpkg_04_msgs__rosidl_typesupport_c.so\n'}
+[8.837198] (pkg_04_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/libpkg_04_msgs__rosidl_typesupport_c.so" to ""\n'}
+[8.837540] (pkg_04_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs\n'}
+[8.837794] (pkg_04_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg\n'}
+[8.837936] (pkg_04_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/detail\n'}
+[8.838048] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/detail/promedio__builder.hpp\n'}
+[8.838152] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/detail/promedio__type_support.hpp\n'}
+[8.838304] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/detail/promedio__struct.hpp\n'}
+[8.838427] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/detail/promedio__traits.hpp\n'}
+[8.838539] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[8.838684] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/promedio.hpp\n'}
+[8.838825] (pkg_04_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs\n'}
+[8.838961] (pkg_04_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg\n'}
+[8.839062] (pkg_04_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/detail\n'}
+[8.839165] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/detail/dds_fastrtps\n'}
+[8.839271] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/detail/promedio__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[8.839395] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[8.839494] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/libpkg_04_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[8.839803] (pkg_04_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/libpkg_04_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[8.839941] (pkg_04_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs\n'}
+[8.840089] (pkg_04_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg\n'}
+[8.840191] (pkg_04_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/detail\n'}
+[8.840293] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/detail/promedio__rosidl_typesupport_introspection_cpp.hpp\n'}
+[8.840437] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/include/pkg_04_msgs/pkg_04_msgs/msg/detail/promedio__type_support.cpp\n'}
+[8.840576] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/libpkg_04_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[8.841152] (pkg_04_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/libpkg_04_msgs__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[8.841295] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/libpkg_04_msgs__rosidl_typesupport_cpp.so\n'}
+[8.841892] (pkg_04_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/libpkg_04_msgs__rosidl_typesupport_cpp.so" to ""\n'}
+[8.842258] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/environment/pythonpath.sh\n'}
+[8.842416] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/environment/pythonpath.dsv\n'}
+[8.842630] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs-0.0.0-py3.12.egg-info\n'}
+[8.842860] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[8.843007] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[8.843114] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[8.843225] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[8.843371] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs\n'}
+[8.843477] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs/pkg_04_msgs_s__rosidl_typesupport_c.so\n'}
+[8.843621] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs/__init__.py\n'}
+[8.843781] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs/_pkg_04_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[8.843925] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs/pkg_04_msgs_s__rosidl_typesupport_fastrtps_c.so\n'}
+[8.844056] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs/msg\n'}
+[8.844178] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs/msg/__init__.py\n'}
+[8.844304] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs/msg/_promedio_s.c\n'}
+[8.844479] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs/msg/_promedio.py\n'}
+[8.844642] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs/_pkg_04_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[8.844797] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs/pkg_04_msgs_s__rosidl_typesupport_introspection_c.so\n'}
+[8.845034] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs/_pkg_04_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[8.902447] (pkg_04_msgs) StdoutLine: {'line': b"Listing '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs'...\n"}
+[8.902670] (pkg_04_msgs) StdoutLine: {'line': b"Compiling '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs/__init__.py'...\n"}
+[8.902820] (pkg_04_msgs) StdoutLine: {'line': b"Listing '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs/msg'...\n"}
+[8.902950] (pkg_04_msgs) StdoutLine: {'line': b"Compiling '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs/msg/__init__.py'...\n"}
+[8.903083] (pkg_04_msgs) StdoutLine: {'line': b"Compiling '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs/msg/_promedio.py'...\n"}
+[8.911081] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs/pkg_04_msgs_s__rosidl_typesupport_fastrtps_c.so\n'}
+[8.911728] (pkg_04_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs/pkg_04_msgs_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[8.912141] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs/pkg_04_msgs_s__rosidl_typesupport_introspection_c.so\n'}
+[8.912750] (pkg_04_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs/pkg_04_msgs_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[8.913144] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs/pkg_04_msgs_s__rosidl_typesupport_c.so\n'}
+[8.913750] (pkg_04_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/python3.12/site-packages/pkg_04_msgs/pkg_04_msgs_s__rosidl_typesupport_c.so" to ""\n'}
+[8.914056] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/libpkg_04_msgs__rosidl_generator_py.so\n'}
+[8.914570] (pkg_04_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/lib/libpkg_04_msgs__rosidl_generator_py.so" to ""\n'}
+[8.914866] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/msg/Promedio.idl\n'}
+[8.915053] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/msg/Promedio.msg\n'}
+[8.915207] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/ament_index/resource_index/package_run_dependencies/pkg_04_msgs\n'}
+[8.915516] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/ament_index/resource_index/parent_prefix_path/pkg_04_msgs\n'}
+[8.915767] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/environment/ament_prefix_path.sh\n'}
+[8.916038] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/environment/ament_prefix_path.dsv\n'}
+[8.916356] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/environment/path.sh\n'}
+[8.916583] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/environment/path.dsv\n'}
+[8.916769] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/local_setup.bash\n'}
+[8.916943] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/local_setup.sh\n'}
+[8.917082] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/local_setup.zsh\n'}
+[8.917279] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/local_setup.dsv\n'}
+[8.917557] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/package.dsv\n'}
+[8.917866] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/ament_index/resource_index/packages/pkg_04_msgs\n'}
+[8.918286] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/export_pkg_04_msgs__rosidl_generator_cExport.cmake\n'}
+[8.918564] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/export_pkg_04_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[8.918858] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/export_pkg_04_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[8.919171] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/export_pkg_04_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[8.919447] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/pkg_04_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[8.919623] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/pkg_04_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[8.919814] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/pkg_04_msgs__rosidl_typesupport_cExport.cmake\n'}
+[8.919983] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/pkg_04_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[8.920258] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/export_pkg_04_msgs__rosidl_generator_cppExport.cmake\n'}
+[8.920481] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/export_pkg_04_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[8.920704] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/export_pkg_04_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[8.920972] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/pkg_04_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[8.921206] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/pkg_04_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[8.921455] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/pkg_04_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[8.921657] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/pkg_04_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[8.922017] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/export_pkg_04_msgs__rosidl_generator_pyExport.cmake\n'}
+[8.922239] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/export_pkg_04_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[8.922463] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[8.922659] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[8.922902] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[8.923126] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[8.923358] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[8.923582] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[8.923783] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[8.924031] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/pkg_04_msgsConfig.cmake\n'}
+[8.924229] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/cmake/pkg_04_msgsConfig-version.cmake\n'}
+[8.924447] (pkg_04_msgs) StdoutLine: {'line': b'-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs/share/pkg_04_msgs/package.xml\n'}
+[8.927418] (-) TimerEvent: {}
+[8.928149] (pkg_04_msgs) CommandEnded: {'returncode': 0}
+[8.972500] (pkg_04_msgs) JobEnded: {'identifier': 'pkg_04_msgs', 'rc': 0}
+[8.975217] (-) EventReactorShutdown: {}

@@ -1,0 +1,17 @@
+[31mCMake Error at CMakeLists.txt:11 (find_package):
+  By not providing "Findrlcpy.cmake" in CMAKE_MODULE_PATH this project has
+  asked CMake to find a package configuration file provided by "rlcpy", but
+  CMake did not find one.
+
+  Could not find a package configuration file provided by "rlcpy" with any of
+  the following names:
+
+    rlcpyConfig.cmake
+    rlcpy-config.cmake
+
+  Add the installation prefix of "rlcpy" to CMAKE_PREFIX_PATH or set
+  "rlcpy_DIR" to a directory containing one of the above files.  If "rlcpy"
+  provides a separate development package or SDK, be sure it has been
+  installed.
+
+[0m

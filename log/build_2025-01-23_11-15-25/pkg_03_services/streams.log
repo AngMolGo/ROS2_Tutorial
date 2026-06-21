@@ -1,0 +1,21 @@
+[0.016s] Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_03_services': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_03_services -DCMAKE_INSTALL_PREFIX=/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_03_services
+[0.186s] -- The C compiler identification is GNU 13.3.0
+[0.323s] -- The CXX compiler identification is GNU 13.3.0
+[0.347s] -- Detecting C compiler ABI info
+[0.446s] -- Detecting C compiler ABI info - done
+[0.465s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.465s] -- Detecting C compile features
+[0.467s] -- Detecting C compile features - done
+[0.481s] -- Detecting CXX compiler ABI info
+[0.593s] -- Detecting CXX compiler ABI info - done
+[0.605s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.605s] -- Detecting CXX compile features
+[0.606s] -- Detecting CXX compile features - done
+[0.610s] -- Found ament_cmake: 2.5.3 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.775s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.912s] -- Found ament_lint_auto: 0.17.1 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.034s] -- Added test 'lint_cmake' to check CMake code style
+[1.036s] -- Added test 'xmllint' to check XML markup files
+[1.038s] -- Configuring done (1.0s)
+[1.043s] -- Generating done (0.0s)
+[1.046s] -- Build files have been written to: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_03_services

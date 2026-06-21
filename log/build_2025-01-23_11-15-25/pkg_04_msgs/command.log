@@ -1,0 +1,1 @@
+Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_04_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_04_msgs -DCMAKE_INSTALL_PREFIX=/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_04_msgs

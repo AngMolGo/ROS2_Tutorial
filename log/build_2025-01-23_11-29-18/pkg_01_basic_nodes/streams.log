@@ -1,0 +1,21 @@
+[0.010s] Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes -- -j12 -l12
+[0.042s] Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes -- -j12 -l12
+[0.050s] Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes
+[0.057s] -- Install configuration: ""
+[0.057s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_01_basic_nodes/lib/pkg_01_basic_nodes/simple_node_printer_py
+[0.057s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_01_basic_nodes/share/ament_index/resource_index/package_run_dependencies/pkg_01_basic_nodes
+[0.057s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_01_basic_nodes/share/ament_index/resource_index/parent_prefix_path/pkg_01_basic_nodes
+[0.057s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_01_basic_nodes/share/pkg_01_basic_nodes/environment/ament_prefix_path.sh
+[0.057s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_01_basic_nodes/share/pkg_01_basic_nodes/environment/ament_prefix_path.dsv
+[0.057s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_01_basic_nodes/share/pkg_01_basic_nodes/environment/path.sh
+[0.057s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_01_basic_nodes/share/pkg_01_basic_nodes/environment/path.dsv
+[0.057s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_01_basic_nodes/share/pkg_01_basic_nodes/local_setup.bash
+[0.058s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_01_basic_nodes/share/pkg_01_basic_nodes/local_setup.sh
+[0.058s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_01_basic_nodes/share/pkg_01_basic_nodes/local_setup.zsh
+[0.058s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_01_basic_nodes/share/pkg_01_basic_nodes/local_setup.dsv
+[0.058s] -- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_01_basic_nodes/share/pkg_01_basic_nodes/package.dsv
+[0.058s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_01_basic_nodes/share/ament_index/resource_index/packages/pkg_01_basic_nodes
+[0.058s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_01_basic_nodes/share/pkg_01_basic_nodes/cmake/pkg_01_basic_nodesConfig.cmake
+[0.058s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_01_basic_nodes/share/pkg_01_basic_nodes/cmake/pkg_01_basic_nodesConfig-version.cmake
+[0.058s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_01_basic_nodes/share/pkg_01_basic_nodes/package.xml
+[0.059s] Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes

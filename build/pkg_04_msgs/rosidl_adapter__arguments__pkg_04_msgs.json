@@ -1,0 +1,6 @@
+{
+  "package_name": "pkg_04_msgs",
+  "non_idl_tuples": [
+    "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_04_msgs:msg/Promedio.msg"
+  ]
+}

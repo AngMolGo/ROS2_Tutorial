@@ -1,0 +1,17 @@
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/lib/pkg_02_pubs_and_subs/pub_node_num_aleat
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/lib/pkg_02_pubs_and_subs/sus_node_num_aleat
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/ament_index/resource_index/package_run_dependencies/pkg_02_pubs_and_subs
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/ament_index/resource_index/parent_prefix_path/pkg_02_pubs_and_subs
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/environment/ament_prefix_path.sh
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/environment/ament_prefix_path.dsv
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/environment/path.sh
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/environment/path.dsv
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/local_setup.bash
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/local_setup.sh
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/local_setup.zsh
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/local_setup.dsv
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/package.dsv
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/ament_index/resource_index/packages/pkg_02_pubs_and_subs
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/cmake/pkg_02_pubs_and_subsConfig.cmake
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/cmake/pkg_02_pubs_and_subsConfig-version.cmake
+/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/package.xml

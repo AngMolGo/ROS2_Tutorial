@@ -1,0 +1,25 @@
+[0.014s] Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes -- -j12 -l12
+[0.041s] -- Found ament_cmake: 2.5.3 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.376s] -- Found rclpy: 7.1.3 (/opt/ros/jazzy/share/rclpy/cmake)
+[0.381s] -- Found rclcpp: 28.1.6 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.455s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.481s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.516s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.552s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.700s] -- Found rmw_implementation_cmake: 7.3.1 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.706s] -- Found rmw_fastrtps_cpp: 8.4.1 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.822s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[0.850s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[0.884s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.153s] -- Configuring done (1.1s)
+[1.163s] -- Generating done (0.0s)
+[1.168s] -- Build files have been written to: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes
+[1.223s] [ 50%] [32mBuilding CXX object CMakeFiles/simple_node_printer_cpp.dir/src/simple_node_printer.cpp.o[0m
+[1.426s] [01m[K/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_01_basic_nodes/src/simple_node_printer.cpp:5:10:[m[K [01;31m[Kfatal error: [m[Krclcpp/rclcpp.hpp: No such file or directory
+[1.426s]     5 | #include [01;31m[K"rclcpp/rclcpp.hpp"[m[K
+[1.426s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[1.427s] compilation terminated.
+[1.429s] gmake[2]: *** [CMakeFiles/simple_node_printer_cpp.dir/build.make:76: CMakeFiles/simple_node_printer_cpp.dir/src/simple_node_printer.cpp.o] Error 1
+[1.429s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/simple_node_printer_cpp.dir/all] Error 2
+[1.430s] gmake: *** [Makefile:146: all] Error 2
+[1.433s] Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes -- -j12 -l12

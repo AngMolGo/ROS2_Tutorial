@@ -1,0 +1,1 @@
+Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_05_networking': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_05_networking -DCMAKE_INSTALL_PREFIX=/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking

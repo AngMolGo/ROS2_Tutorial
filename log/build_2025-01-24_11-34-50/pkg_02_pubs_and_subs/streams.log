@@ -1,0 +1,37 @@
+[0.017s] Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_02_pubs_and_subs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_02_pubs_and_subs -- -j12 -l12
+[0.050s] -- Found ament_cmake: 2.5.3 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.475s] -- Found rclpy: 7.1.3 (/opt/ros/jazzy/share/rclpy/cmake)
+[0.475s] -- Found std_msgs: 5.3.5 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.514s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.529s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.547s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.569s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.609s] -- Found ament_lint_auto: 0.17.1 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.755s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.755s] -- Configured 'flake8' exclude dirs and/or files: 
+[0.756s] -- Added test 'lint_cmake' to check CMake code style
+[0.756s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.757s] -- Added test 'xmllint' to check XML markup files
+[0.758s] -- Configuring done (0.7s)
+[0.764s] -- Generating done (0.0s)
+[0.768s] -- Build files have been written to: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_02_pubs_and_subs
+[0.802s] Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_02_pubs_and_subs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_02_pubs_and_subs -- -j12 -l12
+[0.827s] Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_02_pubs_and_subs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_02_pubs_and_subs
+[0.852s] -- Install configuration: ""
+[0.853s] -- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/lib/pkg_02_pubs_and_subs/pub_node_num_aleat
+[0.853s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/ament_index/resource_index/package_run_dependencies/pkg_02_pubs_and_subs
+[0.854s] -- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/ament_index/resource_index/parent_prefix_path/pkg_02_pubs_and_subs
+[0.854s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/environment/ament_prefix_path.sh
+[0.855s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/environment/ament_prefix_path.dsv
+[0.856s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/environment/path.sh
+[0.856s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/environment/path.dsv
+[0.856s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/local_setup.bash
+[0.857s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/local_setup.sh
+[0.857s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/local_setup.zsh
+[0.857s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/local_setup.dsv
+[0.858s] -- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/package.dsv
+[0.858s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/ament_index/resource_index/packages/pkg_02_pubs_and_subs
+[0.858s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/cmake/pkg_02_pubs_and_subsConfig.cmake
+[0.859s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/cmake/pkg_02_pubs_and_subsConfig-version.cmake
+[0.859s] -- Up-to-date: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/package.xml
+[0.862s] Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_02_pubs_and_subs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_02_pubs_and_subs

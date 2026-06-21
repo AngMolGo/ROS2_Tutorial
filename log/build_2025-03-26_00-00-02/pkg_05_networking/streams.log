@@ -1,0 +1,20 @@
+[0.023s] Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_05_networking': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_05_networking -- -j12 -l12
+[0.072s] Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_05_networking' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_05_networking -- -j12 -l12
+[0.075s] Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_05_networking': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_05_networking
+[0.087s] -- Install configuration: ""
+[0.087s] -- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/ament_index/resource_index/package_run_dependencies/pkg_05_networking
+[0.087s] -- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/ament_index/resource_index/parent_prefix_path/pkg_05_networking
+[0.089s] -- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/environment/ament_prefix_path.sh
+[0.090s] -- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/environment/ament_prefix_path.dsv
+[0.090s] -- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/environment/path.sh
+[0.090s] -- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/environment/path.dsv
+[0.090s] -- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/local_setup.bash
+[0.090s] -- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/local_setup.sh
+[0.091s] -- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/local_setup.zsh
+[0.094s] -- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/local_setup.dsv
+[0.094s] -- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/package.dsv
+[0.094s] -- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/ament_index/resource_index/packages/pkg_05_networking
+[0.094s] -- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/cmake/pkg_05_networkingConfig.cmake
+[0.095s] -- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/cmake/pkg_05_networkingConfig-version.cmake
+[0.095s] -- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_05_networking/share/pkg_05_networking/package.xml
+[0.140s] Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_05_networking' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_05_networking

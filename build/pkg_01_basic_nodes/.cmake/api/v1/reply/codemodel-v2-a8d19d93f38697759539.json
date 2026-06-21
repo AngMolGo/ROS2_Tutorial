@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-83896d3f93cdec0029a7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "pkg_01_basic_nodes",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "param_node_printer_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-param_node_printer_cpp-c6ff51ce59e9fb1bbc9f.json",
+					"name" : "param_node_printer_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pkg_01_basic_nodes_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pkg_01_basic_nodes_uninstall-c9bf5d1066c73c0aedc9.json",
+					"name" : "pkg_01_basic_nodes_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "simple_node_printer_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-simple_node_printer_cpp-ddc0eb1894f3935b4b49.json",
+					"name" : "simple_node_printer_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-7676245025a6fa33f7df.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes",
+		"source" : "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_01_basic_nodes"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

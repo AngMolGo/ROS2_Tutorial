@@ -1,0 +1,10 @@
+{
+  "package_name": "pkg_04_msgs",
+  "output_dir": "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_04_msgs/rosidl_generator_type_description/pkg_04_msgs",
+  "idl_tuples": [
+    "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_04_msgs/rosidl_adapter/pkg_04_msgs:msg/Promedio.idl"
+  ],
+  "include_paths": [
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces"
+  ]
+}

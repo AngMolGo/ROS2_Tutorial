@@ -1,0 +1,16 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from pkg_04_msgs/msg/Promedio.msg
+// generated code does not contain a copyright notice
+
+
+module pkg_04_msgs {
+  module msg {
+    struct Promedio {
+      float promedio;
+
+      string msg;
+
+      sequence<int32> enteros;
+    };
+  };
+};

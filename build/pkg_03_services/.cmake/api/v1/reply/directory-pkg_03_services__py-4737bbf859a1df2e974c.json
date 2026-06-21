@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "pkg_03_services__py",
+		"source" : "/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_03_services/pkg_03_services__py"
+	}
+}

@@ -1,0 +1,21 @@
+[0.009s] Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_01_basic_nodes -DCMAKE_INSTALL_PREFIX=/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_01_basic_nodes
+[0.021s] -- Found ament_cmake: 2.5.3 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.208s] [31mCMake Error at CMakeLists.txt:11 (find_package):
+[0.209s]   By not providing "Findrlcpy.cmake" in CMAKE_MODULE_PATH this project has
+[0.209s]   asked CMake to find a package configuration file provided by "rlcpy", but
+[0.209s]   CMake did not find one.
+[0.209s] 
+[0.209s]   Could not find a package configuration file provided by "rlcpy" with any of
+[0.209s]   the following names:
+[0.209s] 
+[0.209s]     rlcpyConfig.cmake
+[0.209s]     rlcpy-config.cmake
+[0.209s] 
+[0.209s]   Add the installation prefix of "rlcpy" to CMAKE_PREFIX_PATH or set
+[0.209s]   "rlcpy_DIR" to a directory containing one of the above files.  If "rlcpy"
+[0.209s]   provides a separate development package or SDK, be sure it has been
+[0.209s]   installed.
+[0.209s] 
+[0.210s] [0m
+[0.210s] -- Configuring incomplete, errors occurred!
+[0.211s] Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_01_basic_nodes' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/src/pkg_01_basic_nodes -DCMAKE_INSTALL_PREFIX=/home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_01_basic_nodes

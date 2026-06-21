@@ -1,0 +1,32 @@
+-- Found ament_cmake: 2.5.3 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found rclpy: 7.1.3 (/opt/ros/jazzy/share/rclpy/cmake)
+-- Found std_msgs: 5.3.5 (/opt/ros/jazzy/share/std_msgs/cmake)
+-- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found ament_lint_auto: 0.17.1 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Configured 'flake8' exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (0.7s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/build/pkg_02_pubs_and_subs
+-- Install configuration: ""
+-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/ament_index/resource_index/package_run_dependencies/pkg_02_pubs_and_subs
+-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/ament_index/resource_index/parent_prefix_path/pkg_02_pubs_and_subs
+-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/environment/ament_prefix_path.sh
+-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/environment/ament_prefix_path.dsv
+-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/environment/path.sh
+-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/environment/path.dsv
+-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/local_setup.bash
+-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/local_setup.sh
+-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/local_setup.zsh
+-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/local_setup.dsv
+-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/package.dsv
+-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/ament_index/resource_index/packages/pkg_02_pubs_and_subs
+-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/cmake/pkg_02_pubs_and_subsConfig.cmake
+-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/cmake/pkg_02_pubs_and_subsConfig-version.cmake
+-- Installing: /home/angmolgo/Projects/Devs/ROS2/ws_ejercicios/install/pkg_02_pubs_and_subs/share/pkg_02_pubs_and_subs/package.xml
