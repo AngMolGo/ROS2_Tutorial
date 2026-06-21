@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "my_custom_interfaces/srv/ControlGpioLed_Request",
+      "fields": [
+        {
+          "name": "gpio_state_goal",
+          "type": {
+            "type_id": 15,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "my_custom_interfaces/srv/ControlGpioLed_Request",
+      "hash_string": "RIHS01_005dfc4456cd699734ded8dd56a5227f01e63eeaed1ecfa9a0aebe9716ebfa00"
+    }
+  ]
+}

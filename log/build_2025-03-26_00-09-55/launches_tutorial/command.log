@@ -1,0 +1,4 @@
+Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial -- -j12 -l12
+Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial -- -j12 -l12
+Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial
+Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial

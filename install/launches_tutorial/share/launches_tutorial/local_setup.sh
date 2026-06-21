@@ -1,0 +1,1 @@
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial/ament_cmake_environment_hooks/local_setup.sh

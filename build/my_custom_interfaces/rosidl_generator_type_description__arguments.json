@@ -1,0 +1,11 @@
+{
+  "package_name": "my_custom_interfaces",
+  "output_dir": "/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/my_custom_interfaces/rosidl_generator_type_description/my_custom_interfaces",
+  "idl_tuples": [
+    "/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/my_custom_interfaces/rosidl_adapter/my_custom_interfaces:srv/ControlGpioLed.idl"
+  ],
+  "include_paths": [
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces",
+    "service_msgs:/opt/ros/jazzy/share/service_msgs"
+  ]
+}

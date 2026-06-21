@@ -1,0 +1,207 @@
+[0.096s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.096s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7b98b0a99430>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7b98b0bc9a00>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7b98b0bc9a00>>, mixin_verb=('build',))
+[0.132s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.132s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.132s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.132s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.132s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.132s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.132s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox'
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/launches_tutorial) by extensions ['ignore', 'ignore_ament_install']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/launches_tutorial) by extension 'ignore'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/launches_tutorial) by extension 'ignore_ament_install'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/launches_tutorial) by extensions ['colcon_pkg']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/launches_tutorial) by extension 'colcon_pkg'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/launches_tutorial) by extensions ['colcon_meta']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/launches_tutorial) by extension 'colcon_meta'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/launches_tutorial) by extensions ['ros']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/launches_tutorial) by extension 'ros'
+[0.158s] DEBUG:colcon.colcon_core.package_identification:Package 'src/launches_tutorial' with type 'ros.ament_cmake' and name 'launches_tutorial'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_custom_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_custom_interfaces) by extension 'ignore'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_custom_interfaces) by extension 'ignore_ament_install'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_custom_interfaces) by extensions ['colcon_pkg']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_custom_interfaces) by extension 'colcon_pkg'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_custom_interfaces) by extensions ['colcon_meta']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_custom_interfaces) by extension 'colcon_meta'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_custom_interfaces) by extensions ['ros']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_custom_interfaces) by extension 'ros'
+[0.159s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_custom_interfaces' with type 'ros.ament_cmake' and name 'my_custom_interfaces'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_frecuency) by extensions ['ignore', 'ignore_ament_install']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_frecuency) by extension 'ignore'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_frecuency) by extension 'ignore_ament_install'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_frecuency) by extensions ['colcon_pkg']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_frecuency) by extension 'colcon_pkg'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_frecuency) by extensions ['colcon_meta']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_frecuency) by extension 'colcon_meta'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_frecuency) by extensions ['ros']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/test_frecuency) by extension 'ros'
+[0.159s] DEBUG:colcon.colcon_core.package_identification:Package 'src/test_frecuency' with type 'ros.ament_cmake' and name 'test_frecuency'
+[0.159s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.160s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.160s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.160s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.160s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.175s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.175s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.177s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 7 installed packages in /home/angmolgo/Projects/UR_robotics/ws_ROS2_ursim/install
+[0.179s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 400 installed packages in /opt/ros/jazzy
+[0.181s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.242s] Level 5:colcon.colcon_core.verb:set package 'launches_tutorial' build argument 'cmake_args' from command line to 'None'
+[0.242s] Level 5:colcon.colcon_core.verb:set package 'launches_tutorial' build argument 'cmake_target' from command line to 'None'
+[0.242s] Level 5:colcon.colcon_core.verb:set package 'launches_tutorial' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.242s] Level 5:colcon.colcon_core.verb:set package 'launches_tutorial' build argument 'cmake_clean_cache' from command line to 'False'
+[0.242s] Level 5:colcon.colcon_core.verb:set package 'launches_tutorial' build argument 'cmake_clean_first' from command line to 'False'
+[0.242s] Level 5:colcon.colcon_core.verb:set package 'launches_tutorial' build argument 'cmake_force_configure' from command line to 'False'
+[0.242s] Level 5:colcon.colcon_core.verb:set package 'launches_tutorial' build argument 'ament_cmake_args' from command line to 'None'
+[0.242s] Level 5:colcon.colcon_core.verb:set package 'launches_tutorial' build argument 'catkin_cmake_args' from command line to 'None'
+[0.242s] Level 5:colcon.colcon_core.verb:set package 'launches_tutorial' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.243s] DEBUG:colcon.colcon_core.verb:Building package 'launches_tutorial' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial', 'merge_install': False, 'path': '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/src/launches_tutorial', 'symlink_install': True, 'test_result_base': None}
+[0.243s] Level 5:colcon.colcon_core.verb:set package 'my_custom_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.243s] Level 5:colcon.colcon_core.verb:set package 'my_custom_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.243s] Level 5:colcon.colcon_core.verb:set package 'my_custom_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.243s] Level 5:colcon.colcon_core.verb:set package 'my_custom_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.243s] Level 5:colcon.colcon_core.verb:set package 'my_custom_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.243s] Level 5:colcon.colcon_core.verb:set package 'my_custom_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.243s] Level 5:colcon.colcon_core.verb:set package 'my_custom_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.243s] Level 5:colcon.colcon_core.verb:set package 'my_custom_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.243s] Level 5:colcon.colcon_core.verb:set package 'my_custom_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.243s] DEBUG:colcon.colcon_core.verb:Building package 'my_custom_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/my_custom_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/my_custom_interfaces', 'merge_install': False, 'path': '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/src/my_custom_interfaces', 'symlink_install': True, 'test_result_base': None}
+[0.243s] Level 5:colcon.colcon_core.verb:set package 'test_frecuency' build argument 'cmake_args' from command line to 'None'
+[0.243s] Level 5:colcon.colcon_core.verb:set package 'test_frecuency' build argument 'cmake_target' from command line to 'None'
+[0.243s] Level 5:colcon.colcon_core.verb:set package 'test_frecuency' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.243s] Level 5:colcon.colcon_core.verb:set package 'test_frecuency' build argument 'cmake_clean_cache' from command line to 'False'
+[0.243s] Level 5:colcon.colcon_core.verb:set package 'test_frecuency' build argument 'cmake_clean_first' from command line to 'False'
+[0.243s] Level 5:colcon.colcon_core.verb:set package 'test_frecuency' build argument 'cmake_force_configure' from command line to 'False'
+[0.243s] Level 5:colcon.colcon_core.verb:set package 'test_frecuency' build argument 'ament_cmake_args' from command line to 'None'
+[0.243s] Level 5:colcon.colcon_core.verb:set package 'test_frecuency' build argument 'catkin_cmake_args' from command line to 'None'
+[0.243s] Level 5:colcon.colcon_core.verb:set package 'test_frecuency' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.243s] DEBUG:colcon.colcon_core.verb:Building package 'test_frecuency' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency', 'merge_install': False, 'path': '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/src/test_frecuency', 'symlink_install': True, 'test_result_base': None}
+[0.243s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.244s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.244s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/src/launches_tutorial' with build type 'ament_cmake'
+[0.244s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/src/launches_tutorial'
+[0.247s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.247s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.247s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.253s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/src/my_custom_interfaces' with build type 'ament_cmake'
+[0.253s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/src/my_custom_interfaces'
+[0.253s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.253s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.258s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/src/test_frecuency' with build type 'ament_cmake'
+[0.258s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/src/test_frecuency'
+[0.258s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.258s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.266s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\[\e[36m\](⠿⠇2)\[\e[0m\]$ /usr/bin/cmake /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/src/launches_tutorial -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial
+[0.271s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/my_custom_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\[\e[36m\](⠿⠇2)\[\e[0m\]$ /usr/bin/cmake /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/src/my_custom_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/my_custom_interfaces
+[0.275s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\[\e[36m\](⠿⠇2)\[\e[0m\]$ /usr/bin/cmake /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/src/test_frecuency -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency
+[1.277s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\[\e[36m\](⠿⠇2)\[\e[0m\]$ /usr/bin/cmake /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/src/launches_tutorial -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial
+[1.279s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\[\e[36m\](⠿⠇2)\[\e[0m\]$ /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial -- -j12 -l12
+[1.332s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\[\e[36m\](⠿⠇2)\[\e[0m\]$ /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial -- -j12 -l12
+[1.345s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\[\e[36m\](⠿⠇2)\[\e[0m\]$ /usr/bin/cmake --install /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial
+[1.572s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(launches_tutorial)
+[1.573s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\[\e[36m\](⠿⠇2)\[\e[0m\]$ /usr/bin/cmake --install /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial
+[1.575s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial' for CMake module files
+[1.576s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial' for CMake config files
+[1.576s] Level 1:colcon.colcon_core.shell:create_environment_hook('launches_tutorial', 'cmake_prefix_path')
+[1.576s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/hook/cmake_prefix_path.ps1'
+[1.577s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/hook/cmake_prefix_path.dsv'
+[1.577s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/hook/cmake_prefix_path.sh'
+[1.578s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/bin'
+[1.578s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/lib/pkgconfig/launches_tutorial.pc'
+[1.578s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/lib/python3.12/site-packages'
+[1.578s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/bin'
+[1.579s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/package.ps1'
+[1.580s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/package.dsv'
+[1.580s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/package.sh'
+[1.581s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/package.bash'
+[1.581s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/package.zsh'
+[1.582s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/colcon-core/packages/launches_tutorial)
+[1.583s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(launches_tutorial)
+[1.583s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial' for CMake module files
+[1.583s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial' for CMake config files
+[1.584s] Level 1:colcon.colcon_core.shell:create_environment_hook('launches_tutorial', 'cmake_prefix_path')
+[1.584s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/hook/cmake_prefix_path.ps1'
+[1.584s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/hook/cmake_prefix_path.dsv'
+[1.585s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/hook/cmake_prefix_path.sh'
+[1.585s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/bin'
+[1.585s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/lib/pkgconfig/launches_tutorial.pc'
+[1.586s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/lib/python3.12/site-packages'
+[1.586s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/bin'
+[1.586s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/package.ps1'
+[1.587s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/package.dsv'
+[1.587s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/package.sh'
+[1.588s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/package.bash'
+[1.588s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/package.zsh'
+[1.589s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/colcon-core/packages/launches_tutorial)
+[1.936s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\[\e[36m\](⠿⠇2)\[\e[0m\]$ /usr/bin/cmake /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/src/test_frecuency -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency
+[1.937s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\[\e[36m\](⠿⠇2)\[\e[0m\]$ /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency -- -j12 -l12
+[2.058s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\[\e[36m\](⠿⠇2)\[\e[0m\]$ /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency -- -j12 -l12
+[2.059s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(test_frecuency)
+[2.059s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency' for CMake module files
+[2.059s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency' for CMake config files
+[2.059s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/bin'
+[2.059s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/lib/pkgconfig/test_frecuency.pc'
+[2.060s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/lib/python3.12/site-packages'
+[2.060s] Level 1:colcon.colcon_core.environment:checking '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/bin'
+[2.060s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/package.ps1'
+[2.061s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/package.dsv'
+[2.061s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/package.sh'
+[2.061s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/package.bash'
+[2.062s] INFO:colcon.colcon_core.shell:Creating package script '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/package.zsh'
+[2.062s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/colcon-core/packages/test_frecuency)
+[3.942s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[3.942s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[3.942s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '2'
+[3.942s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[3.948s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[3.948s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[3.948s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[3.963s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[3.963s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/local_setup.ps1'
+[3.964s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/_local_setup_util_ps1.py'
+[3.965s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/setup.ps1'
+[3.966s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/local_setup.sh'
+[3.967s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/_local_setup_util_sh.py'
+[3.968s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/setup.sh'
+[3.969s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/local_setup.bash'
+[3.970s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/setup.bash'
+[3.971s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/local_setup.zsh'
+[3.971s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/setup.zsh'

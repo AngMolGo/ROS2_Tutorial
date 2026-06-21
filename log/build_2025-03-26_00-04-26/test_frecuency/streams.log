@@ -1,0 +1,10 @@
+[0.013s] Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\[\e[36m\](⠿⠇2)\[\e[0m\]$ /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency -- -j12 -l12
+[0.064s] [ 50%] [32mBuilding CXX object CMakeFiles/frec_pub.dir/src/frec_publisher.cpp.o[0m
+[0.124s] [01m[K/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/src/test_frecuency/src/frec_publisher.cpp:5:10:[m[K [01;31m[Kfatal error: [m[Krclcpp/rclcpp.hpp: No such file or directory
+[0.124s]     5 | #include [01;31m[K"rclcpp/rclcpp.hpp"[m[K
+[0.124s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[0.124s] compilation terminated.
+[0.126s] gmake[2]: *** [CMakeFiles/frec_pub.dir/build.make:76: CMakeFiles/frec_pub.dir/src/frec_publisher.cpp.o] Error 1
+[0.126s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/frec_pub.dir/all] Error 2
+[0.126s] gmake: *** [Makefile:146: all] Error 2
+[0.128s] Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\[\e[36m\](⠿⠇2)\[\e[0m\]$ /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency -- -j12 -l12

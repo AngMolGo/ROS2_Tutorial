@@ -1,0 +1,47 @@
+[0.013s] Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\[\e[36m\](⠿⠇2)\[\e[0m\]$ /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency -- -j12 -l12
+[0.040s] -- Found ament_cmake: 2.5.3 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.277s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.284s] -- Found rclcpp: 28.1.6 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.320s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.329s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.341s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.356s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.422s] -- Found rmw_implementation_cmake: 7.3.1 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.423s] -- Found rmw_fastrtps_cpp: 8.4.1 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.497s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.569s] -- Found std_msgs: 5.3.5 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.586s] -- Found ament_lint_auto: 0.17.1 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.696s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.696s] -- Configured cppcheck include dirs: 
+[0.696s] -- Configured cppcheck exclude dirs and/or files: 
+[0.697s] -- Added test 'lint_cmake' to check CMake code style
+[0.698s] -- Added test 'uncrustify' to check C / C++ code style
+[0.698s] -- Configured uncrustify additional arguments: 
+[0.698s] -- Added test 'xmllint' to check XML markup files
+[0.699s] -- Configuring done (0.7s)
+[0.710s] -- Generating done (0.0s)
+[0.714s] -- Build files have been written to: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency
+[0.750s] [ 50%] [32mBuilding CXX object CMakeFiles/frec_pub.dir/src/frec_publisher.cpp.o[0m
+[4.436s] [100%] [32m[1mLinking CXX executable frec_pub[0m
+[4.587s] [100%] Built target frec_pub
+[4.597s] Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\[\e[36m\](⠿⠇2)\[\e[0m\]$ /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency -- -j12 -l12
+[4.598s] Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\[\e[36m\](⠿⠇2)\[\e[0m\]$ /usr/bin/cmake --install /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency
+[4.607s] -- Install configuration: ""
+[4.607s] -- Execute custom install script
+[4.607s] -- Symlinking: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/lib/test_frecuency/frec_pub
+[4.616s] -- Symlinking: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/ament_index/resource_index/package_run_dependencies/test_frecuency
+[4.626s] -- Symlinking: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/ament_index/resource_index/parent_prefix_path/test_frecuency
+[4.637s] -- Symlinking: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/environment/ament_prefix_path.sh
+[4.648s] -- Symlinking: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/environment/ament_prefix_path.dsv
+[4.658s] -- Symlinking: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/environment/path.sh
+[4.666s] -- Symlinking: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/environment/path.dsv
+[4.675s] -- Symlinking: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/local_setup.bash
+[4.683s] -- Symlinking: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/local_setup.sh
+[4.691s] -- Symlinking: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/local_setup.zsh
+[4.700s] -- Symlinking: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/local_setup.dsv
+[4.709s] -- Symlinking: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/package.dsv
+[4.718s] -- Symlinking: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/ament_index/resource_index/packages/test_frecuency
+[4.726s] -- Symlinking: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/cmake/test_frecuencyConfig.cmake
+[4.735s] -- Symlinking: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/cmake/test_frecuencyConfig-version.cmake
+[4.743s] -- Symlinking: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/package.xml
+[4.753s] Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\[\e[36m\](⠿⠇2)\[\e[0m\]$ /usr/bin/cmake --install /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency

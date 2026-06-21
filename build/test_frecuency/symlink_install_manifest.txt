@@ -1,0 +1,16 @@
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/lib/test_frecuency/frec_pub
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/ament_index/resource_index/package_run_dependencies/test_frecuency
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/ament_index/resource_index/parent_prefix_path/test_frecuency
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/environment/ament_prefix_path.sh
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/environment/ament_prefix_path.dsv
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/environment/path.sh
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/environment/path.dsv
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/local_setup.bash
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/local_setup.sh
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/local_setup.zsh
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/local_setup.dsv
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/package.dsv
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/ament_index/resource_index/packages/test_frecuency
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/cmake/test_frecuencyConfig.cmake
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/cmake/test_frecuencyConfig-version.cmake
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/package.xml

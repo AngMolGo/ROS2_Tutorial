@@ -1,0 +1,17 @@
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial//launch/__pycache__/launch_file.cpython-312.pyc
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial//launch/my_script_launch.py
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/ament_index/resource_index/package_run_dependencies/launches_tutorial
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/ament_index/resource_index/parent_prefix_path/launches_tutorial
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/environment/ament_prefix_path.sh
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/environment/ament_prefix_path.dsv
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/environment/path.sh
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/environment/path.dsv
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/local_setup.bash
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/local_setup.sh
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/local_setup.zsh
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/local_setup.dsv
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/package.dsv
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/ament_index/resource_index/packages/launches_tutorial
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/cmake/launches_tutorialConfig.cmake
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/cmake/launches_tutorialConfig-version.cmake
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/package.xml

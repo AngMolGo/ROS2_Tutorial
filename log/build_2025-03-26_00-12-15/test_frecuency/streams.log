@@ -1,0 +1,25 @@
+[0.013s] Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\[\e[36m\](⠿⠇2)\[\e[0m\]$ /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency -- -j12 -l12
+[0.077s] [ 50%] [32mBuilding CXX object CMakeFiles/frec_pub.dir/src/frec_publisher.cpp.o[0m
+[3.841s] [100%] [32m[1mLinking CXX executable frec_pub[0m
+[3.991s] [100%] Built target frec_pub
+[4.002s] Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\[\e[36m\](⠿⠇2)\[\e[0m\]$ /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency -- -j12 -l12
+[4.003s] Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\[\e[36m\](⠿⠇2)\[\e[0m\]$ /usr/bin/cmake --install /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency
+[4.011s] -- Install configuration: ""
+[4.012s] -- Execute custom install script
+[4.012s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/lib/test_frecuency/frec_pub
+[4.012s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/ament_index/resource_index/package_run_dependencies/test_frecuency
+[4.012s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/ament_index/resource_index/parent_prefix_path/test_frecuency
+[4.013s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/environment/ament_prefix_path.sh
+[4.013s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/environment/ament_prefix_path.dsv
+[4.013s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/environment/path.sh
+[4.013s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/environment/path.dsv
+[4.013s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/local_setup.bash
+[4.014s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/local_setup.sh
+[4.014s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/local_setup.zsh
+[4.014s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/local_setup.dsv
+[4.014s] -- Symlinking: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/package.dsv
+[4.024s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/ament_index/resource_index/packages/test_frecuency
+[4.024s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/cmake/test_frecuencyConfig.cmake
+[4.024s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/cmake/test_frecuencyConfig-version.cmake
+[4.024s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/package.xml
+[4.026s] Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\[\e]0;\u@\h: \w\a\]\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\[\e[36m\](⠿⠇2)\[\e[0m\]$ /usr/bin/cmake --install /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency

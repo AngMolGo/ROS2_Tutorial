@@ -1,0 +1,6 @@
+{
+  "package_name": "my_custom_interfaces",
+  "non_idl_tuples": [
+    "/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/src/my_custom_interfaces:srv/ControlGpioLed.srv"
+  ]
+}

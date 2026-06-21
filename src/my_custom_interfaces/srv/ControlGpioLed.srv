@@ -1,0 +1,4 @@
+bool gpio_state_goal
+---
+bool success
+string error

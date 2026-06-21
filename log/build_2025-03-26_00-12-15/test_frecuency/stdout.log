@@ -1,0 +1,21 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/frec_pub.dir/src/frec_publisher.cpp.o[0m
+[100%] [32m[1mLinking CXX executable frec_pub[0m
+[100%] Built target frec_pub
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/lib/test_frecuency/frec_pub
+-- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/ament_index/resource_index/package_run_dependencies/test_frecuency
+-- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/ament_index/resource_index/parent_prefix_path/test_frecuency
+-- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/environment/path.sh
+-- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/environment/path.dsv
+-- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/local_setup.bash
+-- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/local_setup.sh
+-- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/local_setup.zsh
+-- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/local_setup.dsv
+-- Symlinking: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/package.dsv
+-- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/ament_index/resource_index/packages/test_frecuency
+-- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/cmake/test_frecuencyConfig.cmake
+-- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/cmake/test_frecuencyConfig-version.cmake
+-- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/test_frecuency/share/test_frecuency/package.xml

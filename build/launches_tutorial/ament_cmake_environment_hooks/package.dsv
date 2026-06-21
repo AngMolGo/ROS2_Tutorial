@@ -1,0 +1,4 @@
+source;share/launches_tutorial/local_setup.bash
+source;share/launches_tutorial/local_setup.dsv
+source;share/launches_tutorial/local_setup.sh
+source;share/launches_tutorial/local_setup.zsh

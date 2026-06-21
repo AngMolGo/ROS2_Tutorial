@@ -1,0 +1,2 @@
+Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency -- -j12 -l12
+Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency' returned '2': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency -- -j12 -l12

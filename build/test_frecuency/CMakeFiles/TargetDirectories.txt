@@ -1,0 +1,10 @@
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency/CMakeFiles/uninstall.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency/CMakeFiles/test_frecuency_uninstall.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency/CMakeFiles/frec_pub.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency/CMakeFiles/test.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency/CMakeFiles/edit_cache.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency/CMakeFiles/rebuild_cache.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency/CMakeFiles/list_install_components.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency/CMakeFiles/install.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency/CMakeFiles/install/local.dir
+/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/test_frecuency/CMakeFiles/install/strip.dir

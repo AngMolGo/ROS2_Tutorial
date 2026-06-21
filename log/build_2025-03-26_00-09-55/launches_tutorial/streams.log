@@ -1,0 +1,23 @@
+[0.012s] Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial -- -j12 -l12
+[0.049s] Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial -- -j12 -l12
+[0.059s] Invoking command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial
+[0.066s] -- Install configuration: ""
+[0.067s] -- Execute custom install script
+[0.067s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial//launch/__pycache__/launch_file.cpython-312.pyc
+[0.068s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial//launch/my_script_launch.py
+[0.068s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/ament_index/resource_index/package_run_dependencies/launches_tutorial
+[0.068s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/ament_index/resource_index/parent_prefix_path/launches_tutorial
+[0.069s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/environment/ament_prefix_path.sh
+[0.069s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/environment/ament_prefix_path.dsv
+[0.069s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/environment/path.sh
+[0.069s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/environment/path.dsv
+[0.070s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/local_setup.bash
+[0.070s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/local_setup.sh
+[0.070s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/local_setup.zsh
+[0.070s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/local_setup.dsv
+[0.070s] -- Symlinking: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/package.dsv
+[0.080s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/ament_index/resource_index/packages/launches_tutorial
+[0.080s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/cmake/launches_tutorialConfig.cmake
+[0.080s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/cmake/launches_tutorialConfig-version.cmake
+[0.081s] -- Up-to-date symlink: /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/install/launches_tutorial/share/launches_tutorial/package.xml
+[0.083s] Invoked command in '/home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/angmolgo/Projects/Devs/ROS2/ws_sandbox/build/launches_tutorial

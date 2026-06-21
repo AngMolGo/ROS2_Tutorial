@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from my_custom_interfaces/srv/ControlGpioLed.srv
+// generated code does not contain a copyright notice
+
+
+module my_custom_interfaces {
+  module srv {
+    struct ControlGpioLed_Request {
+      boolean gpio_state_goal;
+    };
+    struct ControlGpioLed_Response {
+      boolean success;
+
+      string error;
+    };
+  };
+};
